@@ -9,6 +9,52 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "20", date: "2026-11-29", cat: "Spatial · Museum", region: "UK · London", read: "3 min", accent: "zones.", poster: "blog/ARQ24_Day20_Time_Zones.png", slides: ["blog/ARQ24_Day20_Time_Zones.png", "blog/ARQ24_Day20_Time_Zones_2.png", "blog/ARQ24_Day20_Time_Zones_3.png", "blog/ARQ24_Day20_Time_Zones_4.png", "blog/ARQ24_Day20_Time_Zones_5.png", "blog/ARQ24_Day20_Time_Zones_6.png"], alt: "ARQ./24 Day 20 poster: the words TIME ZONES above a bronze circle with a clock face drawn as a cross-section of a building: screens at street level, a domed hall in the middle and a train in the vaults below, labelled REAL TIME, OUR TIME and PAST TIME",
+ md: `
+# Time zones.
+
+**ARQ./24 · Day 20** · Nov 29, 2026 · @Santhosh · Spatial · Museum · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+London Museum, the museum that used to be called the Museum of London, opened its new home on Saturday 28 November in West Smithfield's restored General Market. ArchDaily's Antonia Piñeiro and Blooloop's Hattie Mitchell both wrote it up ahead of the opening.
+
+- **The project:** a £437 million transformation that took a decade. Stanton Williams led the work on the General Market, with Asif Khan Studio as collaborating architect and Julian Harrap Architects on conservation. The old site at London Wall closed on 4 December 2022.
+- **A market back in public use:** ArchDaily says the project returns the General Market to public use for the first time in over three decades. The City of London Corporation expects around two million visitors a year.
+- **Spaces named after time:** the entrance, a covered former street called West Poultry Avenue, is **Real Time**, with screens showing live data about London. The old trading floor is **Our Time**, with 13 large installations, including the Lord Mayor's State Coach and the Buckingham Palace switchboard, on show for the first time. Below ground, at Roman street level, is **Past Time**, the permanent galleries on London's history.
+- **The detail:** in Past Time, a six-metre window looks out onto live Thameslink trains running between Farringdon and City Thameslink.
+- **Open late, free to enter:** the permanent galleries are free. The museum is open until 11pm on Fridays and Saturdays, with late-night programming starting in December. The neighbouring Poultry Market follows in 2028, with temporary exhibition spaces, a learning centre and a collection store.
+
+Director Sharon Ament, quoted by Blooloop: "After a decade of imagining, planning, building, and creating, it is extraordinary to finally throw open the doors."
+
+## The visual, explained
+
+A clock whose face is a cross-section of the building: screens at street level, a domed hall in the middle, and a train running through the vaults below. Each band is one of the museum's time zones: Real Time, Our Time, Past Time. The drawing is my own, not the architects' plans or the museum's identity. Inside the carousel: the opening in numbers, the time-named spaces, the train window, and my take.
+
+[image: ARQ./24 Day 20 poster: TIME ZONES, a clock face drawn as a cross-section of the museum]
+
+## My take
+
+What caught my eye isn't the size of the building. It's the naming. Most buildings name their spaces by where they are: ground floor, basement, level 1. London Museum names them by what you'll find there: the city now, the city in living memory, the city's past. The names work as a map and a story at the same time.
+
+That's a wayfinding lesson for digital products too. A menu labelled "Section 1, Section 2" tells you where you are. A menu labelled by what's inside tells you whether it's worth going there. The catch: a clever name only works if it's backed up by clear signs. "Past Time" is lovely, but a first-time visitor still needs to know it's downstairs. I'd want to see how the signage pairs the two.
+
+## What I'm taking into my own work
+
+In my UX case study on international students in the UK, the journey usually gets described in admin terms: application, visa, enrolment. I'm naming each stage by what it means to the student instead (arriving, settling in, finding your people), and keeping the admin word right next to it, so the name tells the story and the label still tells you where you are.
+
+## Source
+
+- ArchDaily, "London Museum Opens in Smithfield's General Market on November 28" by Antonia Piñeiro (25 November 2026): https://www.archdaily.com/1189192/london-museum-opens-in-smithfields-general-market-on-november-28
+- Blooloop, "London Museum unveils new home in Smithfield" by Hattie Mitchell (24 November 2026): https://blooloop.com/news/london-museum-unveils-smithfield-home
+- London Museum, "London Museum buildings": https://www.londonmuseum.org.uk/smithfield/buildings/
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "19", date: "2026-11-28", cat: "UX · UI", region: "Global · Messaging app", read: "3 min", accent: "labels.", poster: "blog/ARQ24_Day19_No_Labels.png", slides: ["blog/ARQ24_Day19_No_Labels.png", "blog/ARQ24_Day19_No_Labels_2.png", "blog/ARQ24_Day19_No_Labels_3.png", "blog/ARQ24_Day19_No_Labels_4.png", "blog/ARQ24_Day19_No_Labels_5.png", "blog/ARQ24_Day19_No_Labels_6.png"], alt: "ARQ./24 Day 19 poster: the words NO LABELS above a bronze circle with an app tab bar of five icons, while the word labels UPDATES, CALLS, CONTACTS, CHATS and YOU fall away beneath it",
  md: `
 # No labels.
