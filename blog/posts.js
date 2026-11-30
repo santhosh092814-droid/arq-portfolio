@@ -9,6 +9,51 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "21", date: "2026-11-30", cat: "Brand · Identity", region: "Global · Payments", read: "3 min", accent: "back.", poster: "blog/ARQ24_Day21_Bands_Back.png", slides: ["blog/ARQ24_Day21_Bands_Back.png", "blog/ARQ24_Day21_Bands_Back_2.png", "blog/ARQ24_Day21_Bands_Back_3.png", "blog/ARQ24_Day21_Bands_Back_4.png", "blog/ARQ24_Day21_Bands_Back_5.png", "blog/ARQ24_Day21_Bands_Back_6.png"], alt: "ARQ./24 Day 21 poster: the words BANDS BACK above a bronze circle with an old sand-coloured card labelled 1958, its band peeling off, and an arrow to a new blue card where the band returns as a bar holding blocks that run off the edge",
+ md: `
+# Bands back.
+
+**ARQ./24 · Day 21** · Nov 30, 2026 · @Santhosh · Brand · Identity · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+Visa has refreshed its global identity, its first big refresh since 2021. The work is by Base Design, working with Visa's in-house studio. Creative Bloq's Natalie Fear covered it on 28 November, after Creative Boom's Katy Cowan asked "so what's actually changed?" on 24 November.
+
+- **The wordmark stays:** Creative Boom notes the famous wordmark hasn't changed. Every new piece was taken from something Visa already owned.
+- **A new 'V' symbol:** lifted straight from the wordmark, little wingtip included. It's for places where four letters are a squeeze, like some cards and digital assets. Base says it doesn't replace the wordmark, which always appears alongside it. What's gone is the blue, white and yellow flag symbol introduced in 2021.
+- **A hero bar from 1958:** a bar derived from the bands of the original logo. When Bank of America launched BankAmericard in 1958, the name sat between a blue band and a gold one. The bands stayed when the card became Visa in 1976 and disappeared in the mid-2000s. The new bar can hold the wordmark, the 'V' or a message, and the wordmark can now be cropped at the bar's right-hand edge.
+- **A typeface:** Visa Sans, by Displaay Type Foundry, inspired by the wordmark: geometric for consistency at every scale, with rounded forms for warmth.
+- **Three levels:** a core identity for everyday communications, an extended version for expressive storytelling, and "stretched" treatments for bigger cultural moments. It also covers motion, sonic branding and iconography, down to tap-to-pay animations and the "Visa accepted here" stickers on shop doors.
+
+Min Lew, managing partner and executive creative director at Base Design: "When you're working with a brand as iconic as Visa, the challenge isn't recognition. It's relevance."
+
+## The visual, explained
+
+An old card from 1958 with its band peeling off, and an arrow to a new card where the band comes back as a bar, with blocks running off the edge. It's my own drawing, not Visa's artwork or logo. Inside the carousel: the refresh in numbers, the three new parts, a short history of the bands, and my take.
+
+[image: ARQ./24 Day 21 poster: BANDS BACK, a band peeling off an old card and returning as a bar on a new one]
+
+## My take
+
+The easy move for a brand this big would be something shiny and new. Instead, every new element came from the archive: a letter from the wordmark, a bar from the 1958 bands, a typeface drawn from the wordmark. Nothing feels borrowed from other payment brands, because none of it could belong to anyone else.
+
+For product teams, the lesson is that "refresh" doesn't have to mean "replace". People already trust the parts they recognise, so the smart work is finding the old parts that still carry meaning and giving them a new job. That bar running off the edge of the screen is a tiny change, but it makes the identity feel like it's moving, without asking anyone to learn a new brand.
+
+## What I'm taking into my own work
+
+In my UX case study on international students in the UK, it's tempting to design a brand-new app from scratch. But students already rely on things they trust: WhatsApp groups, their university email, the bank app they opened in week one. I'm starting from what they already use and know, and asking what new job those familiar pieces could do, before I draw anything new.
+
+## Source
+
+- Creative Bloq, "Visa's unpretentious brand refresh nails simple design" by Natalie Fear (28 November 2026): https://www.creativebloq.com/news/visas-unpretentious-brand-refresh-nails-simple-design
+- Creative Boom, "Visa has a new look by Base Design. So what's actually changed?" by Katy Cowan (24 November 2026): https://www.creativeboom.com/news/visa-has-a-new-look-by-base-design-so-whats-actually-changed/
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "20", date: "2026-11-29", cat: "Spatial · Museum", region: "UK · London", read: "3 min", accent: "zones.", poster: "blog/ARQ24_Day20_Time_Zones.png", slides: ["blog/ARQ24_Day20_Time_Zones.png", "blog/ARQ24_Day20_Time_Zones_2.png", "blog/ARQ24_Day20_Time_Zones_3.png", "blog/ARQ24_Day20_Time_Zones_4.png", "blog/ARQ24_Day20_Time_Zones_5.png", "blog/ARQ24_Day20_Time_Zones_6.png"], alt: "ARQ./24 Day 20 poster: the words TIME ZONES above a bronze circle with a clock face drawn as a cross-section of a building: screens at street level, a domed hall in the middle and a train in the vaults below, labelled REAL TIME, OUR TIME and PAST TIME",
  md: `
 # Time zones.
