@@ -9,6 +9,47 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "22", date: "2026-12-01", cat: "UX · UI", region: "Global · Security", read: "3 min", accent: "you?", poster: "blog/ARQ24_Day22_Was_It_You.png", slides: ["blog/ARQ24_Day22_Was_It_You.png", "blog/ARQ24_Day22_Was_It_You_2.png", "blog/ARQ24_Day22_Was_It_You_3.png", "blog/ARQ24_Day22_Was_It_You_4.png", "blog/ARQ24_Day22_Was_It_You_5.png"], alt: "ARQ./24 Day 22 poster: the words WAS IT YOU? above a bronze circle with a padlock whose shackle is shaped like a question mark, a six-digit code half typed on its body, a small map card with a location pin and a tag reading NEW DEVICE?",
+ md: `
+# Was it you?
+
+**ARQ./24 · Day 22** · Dec 1, 2026 · @Santhosh · UX · UI · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+Apple's iOS 27.3, currently in beta, includes a redesign of the two-factor authentication (2FA) popup: the prompt you see when someone signs in to your Apple account from a device it doesn't recognise. Aaron Perris spotted it, and 9to5Mac's Ryan Christoffel and iPhone in Canada's Usman Qureshi reported it on 30 November.
+
+- **The old prompt:** iPhone in Canada describes it as showing a map, a confirmation request and a six-digit verification code, usually on your other devices. It says the prompt hadn't seen any visually significant change and had "slowly begun showing its age".
+- **The new prompt:** 9to5Mac says the new design "includes new visuals, a fresh layout of information, and offers clear guidance on what's happening and steps to take". iPhone in Canada describes it as a sleeker, more refined card, closer to recent system notifications in iOS.
+- **When:** 9to5Mac says iOS 27.3 launches to all users "very soon". The same update also brings UI changes to Apple Calendar and StandBy mode.
+
+## The visual, explained
+
+A padlock whose shackle is a question mark, with a six-digit code half typed on its body, a map pin and a "new device?" tag floating beside it. It's my own drawing, not Apple's interface. Inside the carousel: what changed, a before-and-after sketch (my sketch, not Apple's UI), and my take.
+
+[image: ARQ./24 Day 22 poster: WAS IT YOU?, a padlock with a question-mark shackle and a half-typed six-digit code]
+
+## My take
+
+A 2FA prompt shows up at the worst possible moment. You're signing in on a new laptop, or someone else is trying to get into your account, and a map and a code appear on a different device. The question it asks is simple, but the person reading it has to work out what's going on before they can answer safely.
+
+That's why "clear guidance on what's happening and steps to take" is the interesting part of this redesign. Security UX isn't only about blocking attackers. It's about helping a real person make one calm, correct decision under pressure. Explain first, then ask.
+
+## What I'm taking into my own work
+
+In my UX case study on international students in the UK, a lot of the journey is checks: proving who you are, confirming a code, approving a sign-in on a new phone or a new number. I'm treating every one of those moments the same way: say what's happening and why, then show the next step, before asking the student to do anything.
+
+## Source
+
+- 9to5Mac, "iOS 27.3 adds two-factor authentication redesign, here's what's new" by Ryan Christoffel (30 November 2026): https://9to5mac.com/2026/11/30/ios-27-3-adds-two-factor-authentication-redesign-heres-whats-new
+- iPhone in Canada, "iOS 27.3 Redesigns the Two-Factor Sign-In Popup on iPhone" by Usman Qureshi (30 November 2026): https://www.iphoneincanada.ca/2026/11/30/ios-27-3-redesigns-the-two-factor-sign-in-popup-on-iphone/
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "21", date: "2026-11-30", cat: "Brand · Identity", region: "Global · Payments", read: "3 min", accent: "back.", poster: "blog/ARQ24_Day21_Bands_Back.png", slides: ["blog/ARQ24_Day21_Bands_Back.png", "blog/ARQ24_Day21_Bands_Back_2.png", "blog/ARQ24_Day21_Bands_Back_3.png", "blog/ARQ24_Day21_Bands_Back_4.png", "blog/ARQ24_Day21_Bands_Back_5.png", "blog/ARQ24_Day21_Bands_Back_6.png"], alt: "ARQ./24 Day 21 poster: the words BANDS BACK above a bronze circle with an old sand-coloured card labelled 1958, its band peeling off, and an arrow to a new blue card where the band returns as a bar holding blocks that run off the edge",
  md: `
 # Bands back.
