@@ -9,6 +9,48 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "23", date: "2026-12-02", cat: "Colour · Trend", region: "Global · Pantone 2027", read: "3 min", accent: "splash.", poster: "blog/ARQ24_Day23_Make_A_Splash.png", slides: ["blog/ARQ24_Day23_Make_A_Splash.png", "blog/ARQ24_Day23_Make_A_Splash_2.png", "blog/ARQ24_Day23_Make_A_Splash_3.png", "blog/ARQ24_Day23_Make_A_Splash_4.png", "blog/ARQ24_Day23_Make_A_Splash_5.png", "blog/ARQ24_Day23_Make_A_Splash_6.png"], alt: "ARQ./24 Day 23 poster: the words MAKE A SPLASH above a bronze circle with a colour swatch card labelled 14-4812 AQUA SPLASH 2027, its aqua colour block bursting upwards into a crown-shaped splash with drops flying off",
+ md: `
+# Make a splash.
+
+**ARQ./24 · Day 23** · Dec 2, 2026 · @Santhosh · Colour · Trend · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+On 1 December, Pantone named PANTONE 14-4812 Aqua Splash its Colour of the Year for 2027. It's an ocean-inspired blue-green, and Creative Boom's Katy Cowan says it's the first pick in three years that can be called a proper colour.
+
+- **The colour:** Pantone describes it as a blend of blue and green that is fluid, agile and adaptable, shifting in depth and tone like water, with a retro yet tech-forward feel that works in real life and digitally. Leatrice Eiseman, executive director of the Pantone Color Institute, calls it "an expansive aqua shade evocative of vast sea waters".
+- **After two neutrals:** it follows Mocha Mousse (2025), a cocoa shade, and Cloud Dancer (2026), an off-white. Creative Boom says some argued Cloud Dancer was "nothing".
+- **Partners:** Colorplan by GF Smith is Pantone's creative paper partner for 2027 and will release Aqua Splash as a limited-edition paper. Water.org, the safe-water and sanitation nonprofit, is a first-time partner, and a free launch day takes place at the Rubell Museum in Miami on 3 December.
+
+## The visual, explained
+
+A colour swatch card labelled 14-4812 Aqua Splash, its colour block bursting up into a splash with drops flying off. The swatch is my own drawing, not Pantone's chip design. Inside the carousel: the colour itself, the three-year run from cocoa to off-white to aqua, where it's meant to live (screen and paper), and my take.
+
+[image: ARQ./24 Day 23 poster: MAKE A SPLASH, a swatch card whose aqua colour block bursts into a splash]
+
+## My take
+
+A Colour of the Year is a mood, not a brief. It's great for a campaign, a product drop or a moodboard, and after two years of neutrals it's nice to see a colour with some energy again.
+
+But in interfaces, colour has jobs: show what's tappable, show status, carry meaning. A pale aqua can look beautiful on a moodboard and still be hard to read as text on white. Creative Boom's own suggestion for screens is telling: use it as a focal point against dark backgrounds. That's a contrast decision, not a trend decision.
+
+## What I'm taking into my own work
+
+In my UX case study on international students in the UK, colour has to earn its place. Before any accent goes into the design, it gets checked for contrast in the places it will actually be used: buttons, links, alerts, small labels. If a trend colour passes, great. If not, it becomes decoration, not the thing people rely on to find their next step.
+
+## Source
+
+- Creative Boom, "Pantone names Aqua Splash its Colour of the Year for 2027, and colour is officially back" by Katy Cowan (1 December 2026): https://www.creativeboom.com/news/pantones-colour-of-the-year-for-2027/
+- Homes & Gardens, "Pantone's Color of the Year 2027 Is 'Aqua Splash'" (1 December 2026): https://www.homesandgardens.com/decor/paint/pantone-color-of-the-year-2027
+- The Daily Beast, "Pantone Reveals Aqua Splash as 2027 Color of the Year" (1 December 2026): https://www.thedailybeast.com/pantone-reveals-its-color-of-the-year-for-2027
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "22", date: "2026-12-01", cat: "UX · UI", region: "Global · Security", read: "3 min", accent: "you?", poster: "blog/ARQ24_Day22_Was_It_You.png", slides: ["blog/ARQ24_Day22_Was_It_You.png", "blog/ARQ24_Day22_Was_It_You_2.png", "blog/ARQ24_Day22_Was_It_You_3.png", "blog/ARQ24_Day22_Was_It_You_4.png", "blog/ARQ24_Day22_Was_It_You_5.png"], alt: "ARQ./24 Day 22 poster: the words WAS IT YOU? above a bronze circle with a padlock whose shackle is shaped like a question mark, a six-digit code half typed on its body, a small map card with a location pin and a tag reading NEW DEVICE?",
  md: `
 # Was it you?
