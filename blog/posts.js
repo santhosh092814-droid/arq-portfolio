@@ -9,6 +9,48 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "24", date: "2026-12-03", cat: "Accessibility · Film", region: "Global · UK TV · Tech", read: "3 min", accent: "full.", poster: "blog/ARQ24_Day24_Hands_Full.png", slides: ["blog/ARQ24_Day24_Hands_Full.png", "blog/ARQ24_Day24_Hands_Full_2.png", "blog/ARQ24_Day24_Hands_Full_3.png", "blog/ARQ24_Day24_Hands_Full_4.png", "blog/ARQ24_Day24_Hands_Full_5.png", "blog/ARQ24_Day24_Hands_Full_6.png"], alt: "ARQ./24 Day 24 poster: the words HANDS FULL above a bronze circle with a phone scrolling a list by voice, a speech bubble saying Scroll down, a microphone button on the screen and a baby bottle leaning beside it",
+ md: `
+# Hands full.
+
+**ARQ./24 · Day 24** · Dec 3, 2026 · @Santhosh · Accessibility · Film · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+Today, 3 December, is the International Day of Persons with Disabilities. Ahead of it, Apple released a new short film, *All Day Long*, about parents with disabilities and how they use the accessibility features already built into iPhone and Apple Watch to get through an ordinary, chaotic family day.
+
+- **Parents, not kids:** Six Colors' Shelly Brisbin points out that the focus is unusual. Stories about disability and family usually centre on disabled children and their parents; this one centres on disabled parents. It's the second year in a row Apple has made a film for the day; last year's followed college students.
+- **The scenes:** a woman with low vision uses Magnifier to read a pregnancy test. A mother with an upper limb difference uses Voice Control to scroll without waking a sleeping child, then AssistiveTouch on Apple Watch to answer a call in the supermarket. A blind father uses VoiceOver to read a school group text about costume day, and Live Recognition to find out what his kids did in the kitchen. A mother with a physical disability asks Siri to turn on the shower and set the temperature, and a father with Parkinson's uses Action mode to film a birthday party.
+- **The making of it:** it's directed by François Rousselet, with a post-punk version of "Wheels on the Bus" by British band IDLES as the soundtrack. B&T reports it runs on digital and social worldwide, with TV in the US and UK, and that cast members are sharing "Shot on iPhone" portraits made with accessibility features.
+
+## The visual, explained
+
+A phone being scrolled by voice ("Scroll down"), with a microphone button on the screen and a baby bottle leaning beside it: a parent whose hands are busy, and a phone that doesn't need them. All drawings are mine, not stills from the film. Inside the carousel: the day in five moments, the soundtrack and where it airs, the six built-in features, and my take.
+
+[image: ARQ./24 Day 24 poster: HANDS FULL, a phone scrolled by voice with a baby bottle beside it]
+
+## My take
+
+What I like most is that nothing in the film is special equipment. Every scene uses a setting that's already on the phone or the watch. Accessibility isn't a separate product here, it's part of the default one.
+
+And the scenes make a point every designer should remember: a feature built for one person ends up helping many more. Voice Control is built for a parent with a limb difference, but it's just as useful to anyone holding a sleeping baby or a bag of shopping. Microsoft's inclusive design work describes this as permanent, temporary and situational needs: one arm, a broken wrist, a baby in your arms. Design for the first and you help all three. That's why accessibility is never an edge case.
+
+## What I'm taking into my own work
+
+In my UX case study on international students in the UK, I don't only test with someone sitting calmly at a desk. I also test the real moments: walking home after a late shift, one hand on a bag, tired, on bad signal, reading in a second language. If a key task still works then (big targets, clear words, nothing that depends on perfect attention), it works for everyone.
+
+## Source
+
+- B&T, "Apple Spotlights Parents With Disabilities In New Film Soundtracked By IDLES" (3 December 2026): https://www.bandt.com.au/apple-spotlights-parents-with-disabilities-in-new-film-soundtracked-by-idles/
+- Six Colors, "Apple recognizes International Day of Persons with Disabilities with a new film" by Shelly Brisbin (2 December 2026): https://sixcolors.com/post/2026/12/apple-recognizes-international-day-of-persons-with-disabilities-with-a-new-film/
+- FoneArena, "Apple releases accessibility film 'All Day Long' ahead of International Day of Persons with Disabilities" by Srivatsan Sridhar (2 December 2026): https://www.fonearena.com/blog/497922/apple-accessibility-film-all-day-long.html
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "23", date: "2026-12-02", cat: "Colour · Trend", region: "Global · Pantone 2027", read: "3 min", accent: "splash.", poster: "blog/ARQ24_Day23_Make_A_Splash.png", slides: ["blog/ARQ24_Day23_Make_A_Splash.png", "blog/ARQ24_Day23_Make_A_Splash_2.png", "blog/ARQ24_Day23_Make_A_Splash_3.png", "blog/ARQ24_Day23_Make_A_Splash_4.png", "blog/ARQ24_Day23_Make_A_Splash_5.png", "blog/ARQ24_Day23_Make_A_Splash_6.png"], alt: "ARQ./24 Day 23 poster: the words MAKE A SPLASH above a bronze circle with a colour swatch card labelled 14-4812 AQUA SPLASH 2027, its aqua colour block bursting upwards into a crown-shaped splash with drops flying off",
  md: `
 # Make a splash.
