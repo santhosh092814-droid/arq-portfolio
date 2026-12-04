@@ -9,6 +9,47 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "25", date: "2026-12-04", cat: "Brand · Motion", region: "Asia · Music · TV", read: "3 min", accent: "hearts.", poster: "blog/ARQ24_Day25_11_Hearts.png", slides: ["blog/ARQ24_Day25_11_Hearts.png", "blog/ARQ24_Day25_11_Hearts_2.png", "blog/ARQ24_Day25_11_Hearts_3.png", "blog/ARQ24_Day25_11_Hearts_4.png", "blog/ARQ24_Day25_11_Hearts_5.png", "blog/ARQ24_Day25_11_Hearts_6.png"], alt: "ARQ./24 Day 25 poster: the words 11 HEARTS above a bronze circle with a kaleidoscope of eleven overlapping hearts in cobalt, ivory, black and sand, their tips meeting in the centre, ringed by smaller hearts",
+ md: `
+# 11 hearts.
+
+**ARQ./24 · Day 25** · Dec 4, 2026 · @Santhosh · Brand · Motion · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+Eurovision has gone to Asia, and the first Eurovision Song Contest Asia now has its own brand identity, designed by NOT Wieden+Kennedy. Creative Bloq covered the launch on 3 December.
+
+- **The scope:** the identity runs from the first National Selection Shows, featuring all 11 participating countries, through to the Grand Final in Bangkok.
+- **The idea:** at the centre is a kaleidoscope motif, made by multiplying and overlapping multi-coloured Eurovision hearts to create hypnotic patterns.
+- **The system:** it has two parts. Each of the 11 national shows gets bespoke animations and graphics, and the Grand Final gets a vibrant, full-colour motion and design system. All of it had to work inside the EBU's new master brand guidelines while representing the region's cultures.
+- **The challenge, in the designers' words:** Lilia Quinaud, design director at NOT Wieden+Kennedy, said the biggest challenge was "creating an identity that felt fresh and exciting for a new audience" while staying familiar to Eurovision fans, and that the kaleidoscope, "symbolising a space where diverse cultures unite", was the breakthrough "we all fell in love with."
+
+## The visual, explained
+
+Eleven hearts, one for each participating country, with their tips meeting in the middle to form a kaleidoscope on the bronze circle. It's my own drawing of the idea, not the official artwork or the Eurovision logo. Inside the carousel: the 11 shows feeding into one final, how a single heart becomes a pattern, the two-part system, and my take.
+
+[image: ARQ./24 Day 25 poster: 11 HEARTS, a kaleidoscope of eleven overlapping hearts on a bronze circle]
+
+## My take
+
+The clever part is that the team didn't invent a new symbol. They kept the one shape every Eurovision fan already knows, the heart, and changed how it's used: multiplied, overlapped, coloured differently. Familiar first, fresh second.
+
+That's a design system lesson, not only a branding one. Eleven countries each get something bespoke, but everything sits on the same rules, so it still reads as one event. Local freedom on a shared base is exactly what good product systems do too: one set of components, many different screens, nothing that feels like it came from another app.
+
+## What I'm taking into my own work
+
+My UX case study is about international students in the UK, people from very different countries landing in the same system. The temptation is to design one "neutral" version and hope it fits everyone. This story is a reminder to do the opposite: keep a small core people can trust and recognise (the same structure, the same key actions), and leave room for each person to fill it with their own language, context and needs.
+
+## Source
+
+- Creative Bloq, "Eurovision Song Contest Asia debuts hynotic brand identity" by Natalie Fear (3 December 2026): https://www.creativebloq.com/news/eurovision-song-contest-asia-debuts-hynotic-brand-identity
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "24", date: "2026-12-03", cat: "Accessibility · Film", region: "Global · UK TV · Tech", read: "3 min", accent: "full.", poster: "blog/ARQ24_Day24_Hands_Full.png", slides: ["blog/ARQ24_Day24_Hands_Full.png", "blog/ARQ24_Day24_Hands_Full_2.png", "blog/ARQ24_Day24_Hands_Full_3.png", "blog/ARQ24_Day24_Hands_Full_4.png", "blog/ARQ24_Day24_Hands_Full_5.png", "blog/ARQ24_Day24_Hands_Full_6.png"], alt: "ARQ./24 Day 24 poster: the words HANDS FULL above a bronze circle with a phone scrolling a list by voice, a speech bubble saying Scroll down, a microphone button on the screen and a baby bottle leaning beside it",
  md: `
 # Hands full.
