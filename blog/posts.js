@@ -26,7 +26,7 @@ OpenAI has redesigned the ChatGPT mobile app around a bottom tab bar, and on 2 D
 - **Two tabs:** your chats now live in a Home tab, and tools such as Projects and Images sit in a More tab. Eligible users also get a tab for their "dot", OpenAI's proactive assistant.
 - **Pin your own shortcuts:** touch and hold a tool in More to pin it to the tab bar. When the bar is full, the app asks which shortcut to replace.
 - **The rollout:** it's reaching Plus, Pro and Business users gradually, after a smaller first release in November. According to iThinkDifferent, it began on 19 November as a test with some Pro users. The iPhone SE and iPad stay on the classic layout for now.
-- **The way back:** on iPhone, iThinkDifferent points to a "New ChatGPT design" switch in Settings. Meanwhile, on OpenAI's own community forum, several threads posted on 4 and 5 December ask for a way back to the classic interface, mostly from Android users. One asks for a switch between the classic and new designs, an optional bottom bar and the old colour accents. Another describes broken sync and decorative elements they can't turn off.
+- **The way back:** on iPhone, iThinkDifferent points to a "New ChatGPT design" switch in Settings. Meanwhile, on OpenAI's own community forum, several threads posted this week ask for a way back to the classic interface, including from Android users. One asks for a switch between the classic and new designs, an optional bottom bar and the old colour accents. Another describes broken sync and decorative elements they can't turn off.
 
 ## The visual, explained
 
