@@ -9,6 +9,52 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "26", date: "2026-12-05", cat: "UX · UI", region: "Global · AI apps", read: "3 min", accent: "it.", poster: "blog/ARQ24_Day26_Pin_It.png", slides: ["blog/ARQ24_Day26_Pin_It.png", "blog/ARQ24_Day26_Pin_It_2.png", "blog/ARQ24_Day26_Pin_It_3.png", "blog/ARQ24_Day26_Pin_It_4.png", "blog/ARQ24_Day26_Pin_It_5.png", "blog/ARQ24_Day26_Pin_It_6.png"], alt: "ARQ./24 Day 26 poster: the words PIN IT above a bronze circle with an app tab bar of four shortcuts, where a blue pushpin pins a new image shortcut into the third slot while the shortcut it replaced flies away",
+ md: `
+# Pin it.
+
+**ARQ./24 · Day 26** · Dec 5, 2026 · @Santhosh · UX · UI · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+OpenAI has redesigned the ChatGPT mobile app around a bottom tab bar, and on 2 December it started rolling the new design out more widely. MacRumors and iThinkDifferent both covered it that day.
+
+- **Two tabs:** your chats now live in a Home tab, and tools such as Projects and Images sit in a More tab. Eligible users also get a tab for their "dot", OpenAI's proactive assistant.
+- **Pin your own shortcuts:** touch and hold a tool in More to pin it to the tab bar. When the bar is full, the app asks which shortcut to replace.
+- **The rollout:** it's reaching Plus, Pro and Business users gradually, after a smaller first release in November. According to iThinkDifferent, it began on 19 November as a test with some Pro users. The iPhone SE and iPad stay on the classic layout for now.
+- **The way back:** on iPhone, iThinkDifferent points to a "New ChatGPT design" switch in Settings. Meanwhile, on OpenAI's own community forum, several threads posted on 4 and 5 December ask for a way back to the classic interface, mostly from Android users. One asks for a switch between the classic and new designs, an optional bottom bar and the old colour accents. Another describes broken sync and decorative elements they can't turn off.
+
+## The visual, explained
+
+A tab bar with four shortcuts, where a pushpin presses a new one into a slot and the shortcut it replaced flies off. That's the whole feature in one picture: you choose what lives in the bar, and something has to make room. It's my own drawing, not OpenAI's interface or logo. Inside the carousel: the two tabs, how pinning works, the switch on iPhone and the requests on the forum, and my take.
+
+[image: ARQ./24 Day 26 poster: PIN IT, a pushpin pinning a new shortcut into an app tab bar]
+
+## My take
+
+Letting people pin their own shortcuts is a good move. A tab bar is the most valuable space in a mobile app, and the people using the app know better than any designer which tools they reach for every day. Asking which shortcut to replace, instead of silently pushing one out, is a small but respectful detail.
+
+But the forum threads show the other half of control. When a familiar layout changes overnight, some people don't want more options in the new design, they want a door back to the old one, at least for a while. iPhone seems to have that switch. Users on other platforms are asking for it. Same redesign, different experience depending on your device.
+
+Personalisation and reversibility belong together. Give people control over the new thing, and give them a way back while they get used to it.
+
+## What I'm taking into my own work
+
+My UX case study is about international students in the UK, people who already deal with a lot of change at once: a new country, new systems, often a new language. For them, a sudden layout change isn't a small annoyance, it's one more thing to relearn. So in my designs, every big change gets an undo: a clear way back, a short "what moved" note, and the most-used actions kept where people expect them.
+
+## Source
+
+- MacRumors, "ChatGPT Brings Redesigned App to iPhone Duo, Expands 'Dots' Access" by Hartley Charlton (2 December 2026): https://www.macrumors.com/2026/12/02/chatgpt-redesigned-iphone-duo-expands-dots/
+- iThinkDifferent, "Redesigned ChatGPT App Rolls Out to Plus Users and iPhone Duo" by Imran Hussain (2 December 2026): https://www.ithinkdiff.com/redesigned-chatgpt-mobile-app-plus-iphone-duo/
+- OpenAI Developer Community, "Formal Complaint: The New ChatGPT Interface Is a Major Downgrade" (4 December 2026): https://community.openai.com/t/formal-complaint-the-new-chatgpt-interface-is-a-major-downgrade-please-restore-the-classic-design/1424818
+- OpenAI Developer Community, "December 2 Android Update - A Major Step Backwards in User Experience" (4 December 2026): https://community.openai.com/t/december-2-android-update-a-major-step-backwards-in-user-experience/1425051
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "25", date: "2026-12-04", cat: "Brand · Motion", region: "Asia · Music · TV", read: "3 min", accent: "hearts.", poster: "blog/ARQ24_Day25_11_Hearts.png", slides: ["blog/ARQ24_Day25_11_Hearts.png", "blog/ARQ24_Day25_11_Hearts_2.png", "blog/ARQ24_Day25_11_Hearts_3.png", "blog/ARQ24_Day25_11_Hearts_4.png", "blog/ARQ24_Day25_11_Hearts_5.png", "blog/ARQ24_Day25_11_Hearts_6.png"], alt: "ARQ./24 Day 25 poster: the words 11 HEARTS above a bronze circle with a kaleidoscope of eleven overlapping hearts in cobalt, ivory, black and sand, their tips meeting in the centre, ringed by smaller hearts",
  md: `
 # 11 hearts.
