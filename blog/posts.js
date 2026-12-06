@@ -9,6 +9,52 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "27", date: "2026-12-06", cat: "Type · Accessibility", region: "Australia · AI", read: "4 min", accent: "type.", poster: "blog/ARQ24_Day27_Silent_Type.png", slides: ["blog/ARQ24_Day27_Silent_Type.png", "blog/ARQ24_Day27_Silent_Type_2.png", "blog/ARQ24_Day27_Silent_Type_3.png", "blog/ARQ24_Day27_Silent_Type_4.png", "blog/ARQ24_Day27_Silent_Type_5.png", "blog/ARQ24_Day27_Silent_Type_6.png"], alt: "ARQ./24 Day 27 poster: the words SILENT TYPE above a bronze circle with a page of text marked Aa, scrambled symbol tiles drifting away from it, and a blue muted speaker icon",
+ md: `
+# Silent type.
+
+**ARQ./24 · Day 27** · Dec 6, 2026 · @Santhosh · Type · Accessibility · 4 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+On 2 December, RMIT University launched Sans AI in Melbourne: a free font, applied through a Chrome extension, that's designed to stop AI scrapers from reading writers' work. It was made with TBWA\\Australia and endorsed by the Australian Writers' Guild. Creative Bloq, ArtsHub and The Stable all covered it this week.
+
+- **How it works:** writers write as normal, then run their text through the extension before publishing. Readers see ordinary text, but the code underneath is scrambled, so a scraper copies what ArtsHub calls "effectively nonsense". According to Creative Bloq, each character is swapped for a random hidden code that only the font copy attached to that document can draw correctly.
+- **Built for scripts:** the font has 395 characters, matches the spacing of Courier so screenplays keep their line counts, and includes characters for three Indigenous Australian languages: Pitjantjatjara, Yankunytjatjara and Yolŋu Matha. Its look was designed with Helsinki-based type studio Public Letters.
+- **The intent:** "The machine resistant font isn't about rejecting AI," said Prof Lisa Waller, RMIT's Associate Dean of Communication. "It's about giving our students, academics, and the creative industry a simple way to opt their original work out." RMIT says it targets passive, mass-scale scraping; Creative Bloq notes that image-recognition systems could still read the text, more slowly.
+- **The test:** on 4 December, The Inclusive Lens, a blog by a screen reader user, published the results of testing a Sans AI PDF with VoiceOver on a Mac. In Preview and Quick Look, VoiceOver reported "content is empty". In Chrome, nothing at all. VoiceOver's own image recognition produced a summary that changed with every scan. Meanwhile, an AI model reading the page as an image got, in the author's words, "the article, word for word". The author argues the tool fails WCAG and has sent RMIT a formal complaint, asking it to disclose the problem, say whether disabled people were consulted, and fix or withdraw the tool.
+
+## The visual, explained
+
+A page of text, its letters breaking up into random symbols on their way out, and a speaker that has gone quiet. That's the whole story in one picture: the font was built to make machines hear nothing, and a screen reader is a machine too. All drawings are mine, not RMIT's artwork or the font itself. Inside the carousel: what the font does, the craft details, the screen reader test, and my take.
+
+[image: ARQ./24 Day 27 poster: SILENT TYPE, a page of scrambled text and a muted speaker on a bronze circle]
+
+## My take
+
+I like the craft here, and the goal is real. Writers deserve a say over what happens to their work, and matching Courier's spacing so a screenplay keeps its page count is the kind of detail that shows the team understood their users.
+
+But a screen reader works the same way a scraper does: it reads the text under the letters, not the picture of them. So when that text is scrambled, the scraper and the screen reader get the same nonsense. Going by The Inclusive Lens's test, the people locked out first are blind readers, while an AI that reads screenshots still gets every word.
+
+This is the lesson I want to remember: every protection has someone it can lock out, and it's rarely the person you designed it against. You only find out by testing with the people who use your product differently from you, before launch, not after a complaint.
+
+## What I'm taking into my own work
+
+My UX case study is about international students in the UK, and many of them rely on tools that read the page for them: screen readers, translation, copy-and-paste into a dictionary. Every one of those breaks if the text underneath isn't real text. So in my designs, "can assistive tech read this?" sits on the launch checklist next to "does it look right?", and I test with a screen reader before I call a screen done.
+
+## Source
+
+- Creative Bloq, "This free anti-AI font was designed to fool the bots" by Joe Foley (3 December 2026): https://www.creativebloq.com/news/this-free-anti-ai-font-was-designed-to-fool-the-bots
+- ArtsHub, "RMIT launches 'Sans AI', a new machine resistant font that can't be scraped by AI" by Alannah Sue (3 December 2026): https://www.artshub.com.au/news/news/rmit-launches-sans-ai-a-new-machine-resistant-font-that-cant-be-scraped-by-ai-2881828/
+- The Stable, "TBWA\\Australia launches a font that machines can't read" (2 December 2026): https://www.thestable.com.au/tbwaaustralia-launches-a-font-that-machines-cant-read
+- The Inclusive Lens, "Sans AI reads fine to AI. It doesn't read at all to me" (4 December 2026): https://xogium.me/sans-ai-reads-fine-to-ai
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "26", date: "2026-12-05", cat: "UX · UI", region: "Global · AI apps", read: "3 min", accent: "it.", poster: "blog/ARQ24_Day26_Pin_It.png", slides: ["blog/ARQ24_Day26_Pin_It.png", "blog/ARQ24_Day26_Pin_It_2.png", "blog/ARQ24_Day26_Pin_It_3.png", "blog/ARQ24_Day26_Pin_It_4.png", "blog/ARQ24_Day26_Pin_It_5.png", "blog/ARQ24_Day26_Pin_It_6.png"], alt: "ARQ./24 Day 26 poster: the words PIN IT above a bronze circle with an app tab bar of four shortcuts, where a blue pushpin pins a new image shortcut into the third slot while the shortcut it replaced flies away",
  md: `
 # Pin it.
