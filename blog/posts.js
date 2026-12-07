@@ -9,6 +9,51 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "28", date: "2026-12-07", cat: "Brand · Identity", region: "Europe · Aviation", read: "3 min", accent: "name.", poster: "blog/ARQ24_Day28_New_Name.png", slides: ["blog/ARQ24_Day28_New_Name.png", "blog/ARQ24_Day28_New_Name_2.png", "blog/ARQ24_Day28_New_Name_3.png", "blog/ARQ24_Day28_New_Name_4.png", "blog/ARQ24_Day28_New_Name_5.png", "blog/ARQ24_Day28_New_Name_6.png"], alt: "ARQ./24 Day 28 poster: the words NEW NAME above a bronze circle with a white airliner seen from above and a blue luggage tag whose name line has been crossed out and replaced",
+ md: `
+# New name.
+
+**ARQ./24 · Day 28** · Dec 7, 2026 · @Santhosh · Brand · Identity · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+On 3 December, Air France-KLM announced that it plans to rename itself the Aravel Group. NL Times (via the Dutch news agency ANP) reported it that evening, and Paddle Your Own Kanoo followed on 4 December.
+
+- **The name:** according to NL Times, Aravel is built from "art" and "travel", which the company calls its core values. It says its airlines have each "defined the art of travel in their own way": KLM for 107 years, Air France for 93 and Transavia for 60. Paddle Your Own Kanoo adds that the name also nods to the Caravelle, the short-haul jet that Air France and SAS launched in 1959.
+- **The logo:** a letter A inside a triangle with rounded corners. The curved crossbar of the A represents an aircraft's nose, seen from above.
+- **What stays the same:** the new name is for the group, not the airlines. KLM, Air France, Transavia and SAS will keep appearing on their own aircraft. SAS is set to join the group next year, pending regulatory approval; the group already owns nearly 20% and wants more than 60%.
+- **Why now:** CEO Benjamin Smith says the aim is to compete better worldwide, with a name that isn't only about the French and Dutch airlines. He described it as "opening a new, more European era". The old name dates from the 2004 merger and never covered Transavia.
+- **What's next:** shareholders vote on the new name at the annual general meeting on 14 April 2027. Until then, the name and logo will mainly be used in communications, and the change will be gradual. Paddle Your Own Kanoo describes reactions as divided: some praise the aviation details, others find the name and logo bewildering.
+
+## The visual, explained
+
+An airliner seen from above, the same view the new logo is built on, with a luggage tag whose name line has been crossed out and rewritten. It's my own drawing, not the Aravel logo or any airline's livery. Inside the carousel: where the name comes from, which names stay on the planes, the nose hidden in the A, and my take.
+
+[image: ARQ./24 Day 28 poster: NEW NAME, an airliner seen from above with a rewritten name tag on a bronze circle]
+
+## My take
+
+Most people will never meet the Aravel Group. They'll book a KLM or Air France flight, and nothing on their ticket or their plane changes. That's the part I think matters most here: the rename is an umbrella, not a replacement.
+
+When a familiar name changes, the first question people ask isn't "what does the new name mean?", it's "what happens to the thing I already use?". The clearest answer in this story is the line that the airline names stay. If I were writing the announcement, that line would come first, before the art-and-travel story and before the logo.
+
+It's the same in product design. Whenever you rename, restructure or rebrand, lead with what stays the same, then explain what's new.
+
+## What I'm taking into my own work
+
+My UX case study is about international students in the UK, people who are constantly learning new names for things: new banks, new portals, new systems that do something they already know from home. So in my designs, every change starts with what people already recognise: the familiar action, the familiar word, the thing that hasn't moved. Then the new part.
+
+## Source
+
+- NL Times / ANP, "Airline conglomerate Air France-KLM changes its name to Aravel Group" (3 December 2026): https://nltimes.nl/2026/12/03/airline-conglomerate-air-france-klm-changes-its-name-aravel-group
+- Paddle Your Own Kanoo, "One of Europe's Largest Airline Groups Has Just Had a Major Rebrand And Avgeeks Are Very Divided" by Mateusz Maszczynski (4 December 2026): https://www.paddleyourownkanoo.com/2026/12/04/one-of-europes-largest-airline-groups-has-just-had-a-major-rebrand-and-avgeeks-are-very-divided/
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "27", date: "2026-12-06", cat: "Type · Accessibility", region: "Australia · AI", read: "4 min", accent: "type.", poster: "blog/ARQ24_Day27_Silent_Type.png", slides: ["blog/ARQ24_Day27_Silent_Type.png", "blog/ARQ24_Day27_Silent_Type_2.png", "blog/ARQ24_Day27_Silent_Type_3.png", "blog/ARQ24_Day27_Silent_Type_4.png", "blog/ARQ24_Day27_Silent_Type_5.png", "blog/ARQ24_Day27_Silent_Type_6.png"], alt: "ARQ./24 Day 27 poster: the words SILENT TYPE above a bronze circle with a page of text marked Aa, scrambled symbol tiles drifting away from it, and a blue muted speaker icon",
  md: `
 # Silent type.
