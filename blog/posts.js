@@ -9,6 +9,50 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "29", date: "2026-12-08", cat: "UX · UI", region: "Global · In-car", read: "3 min", accent: "max.", poster: "blog/ARQ24_Day29_Six_Max.png", slides: ["blog/ARQ24_Day29_Six_Max.png", "blog/ARQ24_Day29_Six_Max_2.png", "blog/ARQ24_Day29_Six_Max_3.png", "blog/ARQ24_Day29_Six_Max_4.png", "blog/ARQ24_Day29_Six_Max_5.png", "blog/ARQ24_Day29_Six_Max_6.png"], alt: "ARQ./24 Day 29 poster: the words SIX MAX above a bronze circle with an in-car display showing a light map and six widget tiles, while a blue seventh widget with a cross bounces off the screen",
+ md: `
+# Six max.
+
+**ARQ./24 · Day 29** · Dec 8, 2026 · @Santhosh · UX · UI · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+On 7 December, 9to5Google and TechRadar reported that Google's long-promised Android Auto redesign is nearly ready. Google announced the redesign in May without a release date, promising edge-to-edge Maps, new animations, floating UI elements and widgets. Android Authority has now switched the new interface on using the latest app updates.
+
+- **Widgets on the dashboard:** widgets sit over the Maps pane, turned on with a simple toggle in Android Auto's settings. A clock and a weather widget are added by default, and you pick others from your phone. TechRadar describes widgets for media, smart home controls, weather, contacts, Digital Wellbeing and a clock, which can be expanded to fill more of the screen. When widgets are shown next to Maps, a minimised media player appears.
+- **Six, no more:** Android Auto supports up to six widgets, a fixed cap. 9to5Google found no limit on the type of widget, only on number and size: the "At a Glance" widget was shown as "too large", which suggests a maximum width.
+- **Light, at last:** the long-awaited light theme appears to be part of the redesign. It may follow your phone's light or dark mode or the time of day, there's a manual switch in a new quick settings menu, and it extends to third-party apps as well as the system interface.
+- **Not live yet:** the features are in Android Auto version 18.3 but aren't enabled by default, and Google hasn't announced a rollout. 9to5Google thinks a release before the end of 2026 is highly unlikely, noting that Google sometimes announces Android Auto updates around CES in early January.
+
+## The visual, explained
+
+An in-car screen in light mode, with a map and exactly six widget tiles, while a seventh widget bounces off the edge. That's the whole idea in one picture: the screen has a hard limit, and it's there on purpose. All drawings are mine, not Google's interface or screenshots. Inside the carousel: widgets over Maps, the new light theme and quick settings, the six-widget cap, and my take.
+
+[image: ARQ./24 Day 29 poster: SIX MAX, an in-car display with six widgets and a rejected seventh on a bronze circle]
+
+## My take
+
+On a phone, "you can only add six" would sound like a missing feature. In a car, it's the feature. Every extra tile is one more thing a driver's eyes have to find, read and dismiss while they should be looking at the road.
+
+What I like here is that the limit is built into the system, not left to the user's self-control. Google didn't just add widgets; it decided how many is too many and what size is too big, then let people choose within that. That's a design decision you have to defend, because some users will always ask for a seventh slot.
+
+The light theme is the other side of the same idea: the screen should fit the moment, bright cabin or dark road, and it should be one tap to change, not buried in settings.
+
+## What I'm taking into my own work
+
+My UX case study is about international students in the UK, and a lot of their key moments happen under pressure: a visa check, a bank appointment, a deadline from the university. In those moments, more choice isn't more help. So I'm designing those screens like a car dashboard: a small, fixed set of things that matter right now, everything else one step away.
+
+## Source
+
+- 9to5Google, "Android Auto redesign nears release: supports up to six widgets, quick settings, more [Gallery]" by Ben Schoon (7 December 2026): https://9to5google.com/2026/12/07/android-auto-redesign-release-date-nears-preview/
+- TechRadar, "Android Auto will finally get home screen widgets soon — redesign revealed in new beta as hidden code suggests imminent launch" by David Nield (7 December 2026): https://www.techradar.com/vehicle-tech/car-infotainment/android-auto-will-finally-get-home-screen-widgets-soon-redesign-revealed-in-new-beta-as-hidden-code-suggests-imminent-launch
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "28", date: "2026-12-07", cat: "Brand · Identity", region: "Europe · Aviation", read: "3 min", accent: "name.", poster: "blog/ARQ24_Day28_New_Name.png", slides: ["blog/ARQ24_Day28_New_Name.png", "blog/ARQ24_Day28_New_Name_2.png", "blog/ARQ24_Day28_New_Name_3.png", "blog/ARQ24_Day28_New_Name_4.png", "blog/ARQ24_Day28_New_Name_5.png", "blog/ARQ24_Day28_New_Name_6.png"], alt: "ARQ./24 Day 28 poster: the words NEW NAME above a bronze circle with a white airliner seen from above and a blue luggage tag whose name line has been crossed out and replaced",
  md: `
 # New name.
