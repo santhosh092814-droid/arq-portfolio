@@ -9,6 +9,51 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "30", date: "2026-12-09", cat: "UK Design Industry", region: "UK · Creative jobs", read: "3 min", accent: "door.", poster: "blog/ARQ24_Day30_Open_Door.png", slides: ["blog/ARQ24_Day30_Open_Door.png", "blog/ARQ24_Day30_Open_Door_2.png", "blog/ARQ24_Day30_Open_Door_3.png", "blog/ARQ24_Day30_Open_Door_4.png", "blog/ARQ24_Day30_Open_Door_5.png", "blog/ARQ24_Day30_Open_Door_6.png"], alt: "ARQ./24 Day 30 poster: the words OPEN DOOR above a bronze circle with a blue door swung open onto a warm, lit room, and a work ID badge hanging from the door handle",
+ md: `
+# Open door.
+
+**ARQ./24 · Day 30** · Dec 9, 2026 · @Santhosh · UK Design Industry · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+On 7 December, the UK government published the Creative Industries Jobs Plan. In its own words, it "sets out how government, businesses, trade unions and regional leaders will work together over the next three years to build a skilled, resilient workforce in one of the UK's fastest-growing sectors".
+
+- **The sector:** according to the government, the creative industries employ 2.46 million people and have grown more than 2.5 times as fast as the wider economy since 2010.
+- **A new charter:** the Creative Places Skills Charter for England has been signed by more than 30 leading creative businesses and the seven Strategic Authorities named in the Sector Plan. Signatories will work with local leaders, training providers and businesses on skills needs, share best practice and support the growth of creative clusters across England.
+- **Early careers:** the plan points to the £9m Discover Creative Careers programme, expected to leverage up to £27 million of in-kind industry investment, and to the Youth Guarantee. It also mentions new vocational GCSEs, including in creative industries, media and design.
+- **Freelancers:** the plan includes "measures to support freelancers across the sector, from upskilling and training initiatives to extending protections".
+- **The demand:** Tim Davie, co-chair of the Creative Industries Council, said: "With a projected demand for 433,000 additional jobs between now and 2035, our world-class creative industries have the potential to provide many new high-quality opportunities across the UK."
+- **Skills and retention:** Creative Industries Minister Ian Murray said the industries can only stay fit for the future "if we're prioritising and investing in the skills and retention of the workforce."
+
+Closer to home for me: Richard Parker, Mayor of the West Midlands, said "There's never been a better time to be a creative in the West Midlands", adding that "getting a foot in the door isn't always easy".
+
+## The visual, explained
+
+A door swung open onto a warm, lit room, with a work ID badge hanging from the handle. That's the promise of a jobs plan: a way in. Inside the carousel: what the plan is, who signed the new skills charter, the 433,000 jobs figure, and my take on the part that comes after the door. All drawings are mine; there are no logos or official graphics.
+
+[image: ARQ./24 Day 30 poster: OPEN DOOR, a blue door opening onto a lit room with an ID badge on the handle, on a bronze circle]
+
+## My take
+
+Most talk about creative careers is about getting in: training, portfolios, first roles. This plan puts retention right next to skills, and I think that's the right pairing. If a sector keeps training people who then leave, more training won't fix it.
+
+As a designer, I read "retention" as a design problem as much as a policy one. People stay when the first months make sense: clear expectations, someone to ask, work they can see themselves growing in. Those are onboarding problems, and onboarding is something designers know how to fix.
+
+## What I'm taking into my own work
+
+My UX case study is about international students in the UK, and for them the door is only the start: a visa, a first job, a new system that works differently from home. So I'm designing for the first year, not just the first day. Every screen should help someone stay, not just help them arrive.
+
+## Source
+
+- GOV.UK press release, "New jobs plan to open up opportunities in the creative industries" (7 December 2026): https://www.gov.uk/government/news/new-jobs-plan-to-open-up-opportunities-in-the-creative-industries
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "29", date: "2026-12-08", cat: "UX · UI", region: "Global · In-car", read: "3 min", accent: "max.", poster: "blog/ARQ24_Day29_Six_Max.png", slides: ["blog/ARQ24_Day29_Six_Max.png", "blog/ARQ24_Day29_Six_Max_2.png", "blog/ARQ24_Day29_Six_Max_3.png", "blog/ARQ24_Day29_Six_Max_4.png", "blog/ARQ24_Day29_Six_Max_5.png", "blog/ARQ24_Day29_Six_Max_6.png"], alt: "ARQ./24 Day 29 poster: the words SIX MAX above a bronze circle with an in-car display showing a light map and six widget tiles, while a blue seventh widget with a cross bounces off the screen",
  md: `
 # Six max.
