@@ -9,6 +9,49 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "31", date: "2026-12-10", cat: "Brand · Identity", region: "US · Orchestra", read: "3 min", accent: "score.", poster: "blog/ARQ24_Day31_City_Score.png", slides: ["blog/ARQ24_Day31_City_Score.png", "blog/ARQ24_Day31_City_Score_2.png", "blog/ARQ24_Day31_City_Score_3.png", "blog/ARQ24_Day31_City_Score_4.png", "blog/ARQ24_Day31_City_Score_5.png", "blog/ARQ24_Day31_City_Score_6.png"], alt: "ARQ./24 Day 31 poster: the words CITY SCORE above a bronze circle with a musical stave where each note's stem is a skyscraper, in cream and blue",
+ md: `
+# City score.
+
+**ARQ./24 · Day 31** · Dec 10, 2026 · @Santhosh · Brand · Identity · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+The New York Philharmonic has a new identity, created by the branding agency JKR. It launched as Gustavo Dudamel begins his first season as the orchestra's music and artistic director, and it runs across the orchestra's redesigned digital platforms, city-wide campaigns and performances.
+
+- **Out with the monogram:** the new wordmark replaces the rotated, mirrored "NY PHIL" monogram that Ogilvy created in 2022. "New York Philharmonic" now sits in two lines of heavy, condensed capitals.
+- **Type from a record:** the wordmark uses NYP Display, a custom typeface developed with Commercial Type. It draws on the lettering of a 1960s Columbia Records box set of Sibelius's seven symphonies, performed by the orchestra under Leonard Bernstein, redrawn to work on screens. A refined serif, Items, carries the rest of the system.
+- **The gap:** in the launch animation, "New" and "York" slide apart to make room for the city: a coffee cup, a pedestrian crossing signal and a harp-playing pigeon.
+- **Colour:** black and white form the backbone, with hot pink, sunshine yellow, electric blue and teal accents that Creative Boom links to Dudamel's Venezuelan roots.
+- **The idea, in JKR's words:** executive creative director Michael Ciancio talks about "bringing the concert hall to the street". Lisa Grow, the orchestra's vice president of marketing and customer experience, calls the identity "a bold expression of who we are", "rooted in New York".
+
+## The visual, explained
+
+A musical stave where every note's stem is a skyscraper: the city as a score. That's the idea behind this rebrand: the orchestra stops being a building you visit and becomes part of the street. Inside the carousel: the old monogram versus the new wordmark, where the typeface came from, the "gap" in the animation, and my take. All drawings are mine; there are no logos, typefaces or campaign images from the orchestra or JKR.
+
+[image: ARQ./24 Day 31 poster: CITY SCORE, a musical stave with skyscraper notes on a bronze circle]
+
+## My take
+
+The interesting part isn't the new wordmark, it's where the brand chooses to live. Coffee cups, crossing signals, subway entrances, bus sides: JKR designed for the places New Yorkers already are, not for the concert hall they might one day visit. The gap between "New" and "York" says it plainly: the city fills the space.
+
+That's a UX lesson as much as a branding one. Most services are designed as destinations: a portal, an app, a front desk. People don't go there until they have to. The better move is to show up in the places and habits people already have.
+
+## What I'm taking into my own work
+
+My UX case study is about international students in the UK. The official information they need already exists, but it's spread across portals they only visit when something has gone wrong. The real conversations happen elsewhere: group chats, friends, the walk between campus and a part-time job. So my research starts with one question: where are they already looking? Then the design goes there.
+
+## Source
+
+- Creative Boom, Tom May, "New York Philharmonic swaps its tilted monogram for a brand that belongs to the street" (9 December 2026): https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street/
+- Creative Bloq, Natalie Fear, "The New York Philharmonic identity ain't no stuffy orchestra rebrand" (9 December 2026): https://www.creativebloq.com/news/the-new-york-philharmonic-identity-aint-no-stuffy-orchestra-rebrand
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "30", date: "2026-12-09", cat: "UK Design Industry", region: "UK · Creative jobs", read: "3 min", accent: "door.", poster: "blog/ARQ24_Day30_Open_Door.png", slides: ["blog/ARQ24_Day30_Open_Door.png", "blog/ARQ24_Day30_Open_Door_2.png", "blog/ARQ24_Day30_Open_Door_3.png", "blog/ARQ24_Day30_Open_Door_4.png", "blog/ARQ24_Day30_Open_Door_5.png", "blog/ARQ24_Day30_Open_Door_6.png"], alt: "ARQ./24 Day 30 poster: the words OPEN DOOR above a bronze circle with a blue door swung open onto a warm, lit room, and a work ID badge hanging from the door handle",
  md: `
 # Open door.
