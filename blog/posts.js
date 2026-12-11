@@ -9,6 +9,49 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "32", date: "2026-12-11", cat: "Type · UX/UI", region: "Global · Video platform", read: "3 min", accent: "fit.", poster: "blog/ARQ24_Day32_Tight_Fit.png", slides: ["blog/ARQ24_Day32_Tight_Fit.png", "blog/ARQ24_Day32_Tight_Fit_2.png", "blog/ARQ24_Day32_Tight_Fit_3.png", "blog/ARQ24_Day32_Tight_Fit_4.png", "blog/ARQ24_Day32_Tight_Fit_5.png", "blog/ARQ24_Day32_Tight_Fit_6.png"], alt: "ARQ./24 Day 32 poster: the words TIGHT FIT above a bronze circle where a vice squeezes a video card, its title condensed into tall, narrow letters",
+ md: `
+# Tight fit.
+
+**ARQ./24 · Day 32** · Dec 11, 2026 · @Santhosh · Type · UX/UI · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+YouTube has changed the font of its video titles, and people noticed straight away.
+
+- **The new font:** 9to5Google reports that it's called YouTube Marquee: a thinner, condensed font that replaces YouTube Sans, which had been the default for several years. Creative Bloq describes the new title text as bolder and narrower, based on YouTube's own wordmark.
+- **Where it shows:** video titles and channel banners. According to 9to5Google, it appeared on desktop first and has been spreading to mobile since around 9 December, though not on every device yet.
+- **Where it came from:** 9to5Google says it resembles the YouTube logo font from 2005 to 2015, with some tweaks. Creative Bloq notes that YouTube appeared to test it through 2026 before it went global this week.
+- **The reaction:** Creative Bloq calls the overall response negative. One Redditor said the font "looks so out of place and takes more effort to read"; another called it "claustrophobic and ugly". Chrome extensions that switch titles back to YouTube Sans have already appeared.
+- **Why it matters:** as 9to5Google's Damien Wilde points out, YouTube runs UI tests all the time, but font changes are rare. And while a font isn't a functional change, it does affect usability.
+
+## The visual, explained
+
+A vice squeezing a video card until its title turns into tall, narrow letters. That's the story in one picture: a wider, friendlier text face swapped for a condensed one, in the one place people read most on the platform. Inside the carousel: what changed, how viewers reacted, where the new letterforms come from, and my take. All drawings are mine; there are no YouTube logos, fonts or screenshots.
+
+[image: ARQ./24 Day 32 poster: TIGHT FIT, a vice squeezing a video card on a bronze circle]
+
+## My take
+
+Titles aren't a branding surface first. They're how people decide what to watch: you scan a grid of them in a second or two, often on a small screen. A condensed face built from a logo looks great big and alone. At title size, in a list, it has to do a different job: be read fast, by everyone.
+
+The lesson for me is simple: the more often people read something, the more it should be tested for reading, not just for looks. A brand moment on a banner is fine. A brand moment in every row of every page is an interface decision, and it deserves a scan test with real people.
+
+## What I'm taking into my own work
+
+My UX case study is about international students in the UK. Many of them read official information in a second language, often quickly, between lectures and shifts. For them, every bit of extra effort to read adds up. So in my designs, legibility comes before personality: clear sizes, generous widths, and a quick test where people scan a screen and tell me what they found.
+
+## Source
+
+- Creative Bloq, Daniel John, "Yes, YouTube has a new font. No, you're not the only one who hates it" (10 December 2026): https://www.creativebloq.com/news/yes-youtube-has-a-new-font-no-youre-not-the-only-one-who-hates-it
+- 9to5Google, Damien Wilde, "YouTube just made a substantial font change on desktop and mobile" (10 December 2026): https://9to5google.com/2026/12/10/youtube-just-made-a-substantial-font-change-on-desktop-and-mobile/
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "31", date: "2026-12-10", cat: "Brand · Identity", region: "US · Orchestra", read: "3 min", accent: "score.", poster: "blog/ARQ24_Day31_City_Score.png", slides: ["blog/ARQ24_Day31_City_Score.png", "blog/ARQ24_Day31_City_Score_2.png", "blog/ARQ24_Day31_City_Score_3.png", "blog/ARQ24_Day31_City_Score_4.png", "blog/ARQ24_Day31_City_Score_5.png", "blog/ARQ24_Day31_City_Score_6.png"], alt: "ARQ./24 Day 31 poster: the words CITY SCORE above a bronze circle with a musical stave where each note's stem is a skyscraper, in cream and blue",
  md: `
 # City score.
