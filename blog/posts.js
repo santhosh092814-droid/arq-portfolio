@@ -9,6 +9,49 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "33", date: "2026-12-24", cat: "Brand · Identity", region: "Global · 2026 in review", read: "3 min", accent: "seat.", poster: "blog/ARQ24_Day33_Back_Seat.png", slides: ["blog/ARQ24_Day33_Back_Seat.png", "blog/ARQ24_Day33_Back_Seat_2.png", "blog/ARQ24_Day33_Back_Seat_3.png", "blog/ARQ24_Day33_Back_Seat_4.png", "blog/ARQ24_Day33_Back_Seat_5.png", "blog/ARQ24_Day33_Back_Seat_6.png"], alt: "ARQ./24 Day 33 poster: the words BACK SEAT above a bronze circle with a cream car, where the letters Aa sit at the steering wheel and a small round logo badge rides in the back seat",
+ md: `
+# Back seat.
+
+**ARQ./24 · Day 33** · Dec 24, 2026 · @Santhosh · Brand · Identity · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+As 2026 wraps up, Creative Bloq's design editor Daniel John looked back at the year in branding and noticed something: there were very few new logos. The identity work didn't stop. It just moved.
+
+- **A quiet year for logos:** rebrands and new logos were thin on the ground in 2026. John links this to the "brand tweak" trend: refreshing a brand without throwing out the mark.
+- **Coca-Cola:** its global refresh, led by JKR, builds on assets the brand already owns, like the ribbon and Arden Square, and adds a new typeface. As Coca-Cola puts it, what's new isn't "a new logo or a completely different visual language".
+- **Visa:** working with Base Design, Visa kept its logo and added a bespoke typeface, a standalone "V" symbol and a more expressive graphic system.
+- **Tinder:** its first major rebrand in nearly a decade, by PORTO ROCHA, did bring a new wordmark. But the bigger change was an editorial feel: expressive typography and a tone of voice inspired by a dating columnist.
+- **Why now?** John suggests a few reasons: brands valuing their heritage more, caution after the rebrand controversies of 2024 and 2025, and a digital, motion-led world where typography, motion and tone of voice can carry a brand's personality.
+- **His conclusion:** the logo isn't dead, but "it might just have a little less work to do."
+
+## The visual, explained
+
+A car where the letters "Aa" sit at the steering wheel and a small round logo badge rides in the back seat. That's the year in one picture: type, motion and voice are driving, and the logo is still in the car, just not in charge. Inside the carousel: how quiet the year was for new logos, what Coca-Cola, Visa and Tinder changed instead, why it's happening now, and my take. All drawings are mine; the logo badge is invented, and there are no real logos, typefaces or campaign images.
+
+[image: ARQ./24 Day 33 poster: BACK SEAT, a car driven by the letters Aa with a logo badge in the back seat, on a bronze circle]
+
+## My take
+
+People don't use a logo. They glance at it. What they actually spend time with is everything else: the words on a screen, the type they read, how a button moves, the tone of an email that arrives when something has gone wrong. That's where a brand earns trust or loses it.
+
+So when brands move their energy from the mark to the system, they're moving it into UX territory. Tone of voice is microcopy. Typography is legibility. Motion is feedback. This year's quiet rebrands are a reminder that the most "on-brand" thing a product can do is be clear.
+
+## What I'm taking into my own work
+
+My UX case study is about international students in the UK. The organisations they deal with all have logos, but what students remember is the wording: a confusing email, a form that doesn't explain itself, a message that sounds like a warning when it's only a reminder. In my designs, I'm treating the words as the main design material: plain, kind and clear first, then tested with real students to see if they understand what to do next.
+
+## Source
+
+- Creative Bloq, Daniel John, "2026 was the year the logo took a back seat in brand design" (23 December 2026): https://www.creativebloq.com/news/2026-was-the-year-the-logo-took-a-back-seat-in-brand-design
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "32", date: "2026-12-11", cat: "Type · UX/UI", region: "Global · Video platform", read: "3 min", accent: "fit.", poster: "blog/ARQ24_Day32_Tight_Fit.png", slides: ["blog/ARQ24_Day32_Tight_Fit.png", "blog/ARQ24_Day32_Tight_Fit_2.png", "blog/ARQ24_Day32_Tight_Fit_3.png", "blog/ARQ24_Day32_Tight_Fit_4.png", "blog/ARQ24_Day32_Tight_Fit_5.png", "blog/ARQ24_Day32_Tight_Fit_6.png"], alt: "ARQ./24 Day 32 poster: the words TIGHT FIT above a bronze circle where a vice squeezes a video card, its title condensed into tall, narrow letters",
  md: `
 # Tight fit.
