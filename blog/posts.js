@@ -9,11 +9,11 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
-{day: "33", date: "2026-12-24", cat: "Brand · Identity", region: "Global · 2026 in review", read: "3 min", accent: "seat.", poster: "blog/ARQ24_Day33_Back_Seat.png", slides: ["blog/ARQ24_Day33_Back_Seat.png", "blog/ARQ24_Day33_Back_Seat_2.png", "blog/ARQ24_Day33_Back_Seat_3.png", "blog/ARQ24_Day33_Back_Seat_4.png", "blog/ARQ24_Day33_Back_Seat_5.png", "blog/ARQ24_Day33_Back_Seat_6.png"], alt: "ARQ./24 Day 33 poster: the words BACK SEAT above a bronze circle with a cream car, where the letters Aa sit at the steering wheel and a small round logo badge rides in the back seat",
+{day: "45", date: "2026-12-24", cat: "Brand · Identity", region: "Global · 2026 in review", read: "3 min", accent: "seat.", poster: "blog/ARQ24_Day45_Back_Seat.png", slides: ["blog/ARQ24_Day45_Back_Seat.png", "blog/ARQ24_Day45_Back_Seat_2.png", "blog/ARQ24_Day45_Back_Seat_3.png", "blog/ARQ24_Day45_Back_Seat_4.png", "blog/ARQ24_Day45_Back_Seat_5.png", "blog/ARQ24_Day45_Back_Seat_6.png"], alt: "ARQ./24 Day 45 poster: the words BACK SEAT above a bronze circle with a cream car, where the letters Aa sit at the steering wheel and a small round logo badge rides in the back seat",
  md: `
 # Back seat.
 
-**ARQ./24 · Day 33** · Dec 24, 2026 · @Santhosh · Brand · Identity · 3 min read
+**ARQ./24 · Day 45** · Dec 24, 2026 · @Santhosh · Brand · Identity · 3 min read
 
 ## What is ARQ./24?
 
@@ -34,7 +34,7 @@ As 2026 wraps up, Creative Bloq's design editor Daniel John looked back at the y
 
 A car where the letters "Aa" sit at the steering wheel and a small round logo badge rides in the back seat. That's the year in one picture: type, motion and voice are driving, and the logo is still in the car, just not in charge. Inside the carousel: how quiet the year was for new logos, what Coca-Cola, Visa and Tinder changed instead, why it's happening now, and my take. All drawings are mine; the logo badge is invented, and there are no real logos, typefaces or campaign images.
 
-[image: ARQ./24 Day 33 poster: BACK SEAT, a car driven by the letters Aa with a logo badge in the back seat, on a bronze circle]
+[image: ARQ./24 Day 45 poster: BACK SEAT, a car driven by the letters Aa with a logo badge in the back seat, on a bronze circle]
 
 ## My take
 
@@ -49,6 +49,515 @@ My UX case study is about international students in the UK. The organisations th
 ## Source
 
 - Creative Bloq, Daniel John, "2026 was the year the logo took a back seat in brand design" (23 December 2026): https://www.creativebloq.com/news/2026-was-the-year-the-logo-took-a-back-seat-in-brand-design
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
+{day: "44", date: "2026-12-23", cat: "Film · Colour", region: "Global · Game adaptation", read: "3 min", accent: "cold.", poster: "blog/ARQ24_Day44_Too_Cold.png", alt: "ARQ./24 Day 44 poster: the words TOO COLD above a bronze circle with a film frame split down the middle, a warm saturated landscape on the left and a cold grey-blue version on the right, and a warm-to-cold slider below",
+ md: `
+# Too cold.
+
+**ARQ./24 · Day 44** · Dec 23, 2026 · @Santhosh · Film · Colour · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+Sony and Columbia Pictures have released the first trailer for the live-action Zelda film, and the biggest debate isn't the cast. It's the colour. Creative Bloq's Joe Foley reported on 23 December.
+
+- **The trailer:** it confirms the cast, including Benjamin Evan Ainsworth as Link and Bo Bragason as Zelda, and appears to be set in the Hyrule of *Breath of the Wild* and *Tears of the Kingdom*, with locations such as Hyrule Castle, Kokiri Forest and the Zora domain. There's no dialogue.
+- **The timing:** it lands in a big year for the series, which marked the 40th anniversary of the original game.
+- **The split:** some fans praise the faithful character designs. Others question the choice of live action over animation.
+- **The main criticism:** the colour grade. Critics say the cool, muted palette loses the series' vibrant look and makes Hyrule Field appear pale and yellow. One person on X wrote: "We want Zelda to be warm and saturated, not cold and blue."
+- **Release:** the article says the film comes out on 30 April.
+
+## The visual, explained
+
+A single film frame split in two: warm and saturated on one side, cold and grey on the other, with a slider between them. One setting, two very different feelings. The drawing is mine; there are no stills or characters from the film or the games.
+
+[image: ARQ./24 Day 44 poster: the words TOO COLD above a bronze circle with a film frame split down the middle, a warm saturated landscape on the left and a cold grey-blue version on the right, and a warm-to-cold slider below]
+
+## My take
+
+Colour is memory. Fans don't just remember what Hyrule looks like, they remember how it *felt*: warm, bright, inviting. A muted, "realistic" grade can be technically beautiful and still feel wrong, because it breaks an expectation built over decades.
+
+It's the same in product design. When you change a familiar colour, people notice the mood before they notice the reason. If the change is intentional, explain it; if it's a trend, ask whether it serves the people who already love the thing.
+
+## What I'm taking into my own work
+
+In my case study, colour carries meaning for students under pressure: red for a deadline, green for done. I'm keeping those meanings consistent and never relying on colour alone, so the message survives for colour-blind users, on dim screens and in a second language.
+
+## Source
+
+- Creative Bloq, Joe Foley, "'Cold and muted' Zelda trailer leaves fans divided" (23 December 2026): https://www.creativebloq.com/news/cold-and-muted-zelda-trailer-leaves-fans-divided
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
+{day: "43", date: "2026-12-22", cat: "Exhibition", region: "UK · London · 2027", read: "3 min", accent: "play.", poster: "blog/ARQ24_Day43_In_Play.png", alt: "ARQ./24 Day 43 poster: the words IN PLAY above a bronze circle with a museum plinth under a spotlight, holding a stack of plain coloured building blocks",
+ md: `
+# In play.
+
+**ARQ./24 · Day 43** · Dec 22, 2026 · @Santhosh · Exhibition · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+The Design Museum in London has announced a major Lego exhibition. Creative Bloq's Tom May wrote about it on 22 December.
+
+- **The show:** The Lego Exhibition: Building Worlds, a collaboration with the Lego Group, runs from 31 May 2027 to 23 April 2028.
+- **A first:** it's billed as the first major museum exhibition to explore the design story behind the brand.
+- **What's in it:** loans from Lego's archives in Billund, which the museum calls "unprecedented", including items never shown in public, plus work by Lego fans of all ages and by designers, architects and artists the brick has inspired.
+- **The central idea:** the "System in Play", the principle that every element should connect with every other.
+- **Some history from the article:** Lego dates back to 1932, the system launched in 1955 and the standard brick followed in 1958. Six eight-stud bricks of one colour can be combined in 915,103,765 ways.
+
+## The visual, explained
+
+A museum plinth under a spotlight, with a stack of building blocks on top. Toys, treated as design history. The drawing is mine: plain blocks, not Lego bricks, and no logos.
+
+[image: ARQ./24 Day 43 poster: the words IN PLAY above a bronze circle with a museum plinth under a spotlight, holding a stack of plain coloured building blocks]
+
+## My take
+
+"System in Play" is one of the best definitions of a design system I've seen: every piece connects with every other. That's what makes the brick last: a 1958 piece still fits a set bought today.
+
+It's exactly what we aim for with UI component libraries. The goal isn't a pile of nice parts. It's parts that always fit together, so anyone can build something new without breaking what already works.
+
+## What I'm taking into my own work
+
+For my case study, I'm building a small component set before designing full screens: buttons, form fields, status messages and step indicators that always combine the same way. If students learn one screen, the rest should feel familiar.
+
+## Source
+
+- Creative Bloq, Tom May, "Lego and the Design Museum is a match made in heaven" (22 December 2026): https://www.creativebloq.com/news/lego-and-the-design-museum-is-a-match-made-in-heaven
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
+{day: "42", date: "2026-12-21", cat: "Motion · Animation", region: "Global · Free tool", read: "3 min", accent: "book.", poster: "blog/ARQ24_Day42_Flip_Book.png", alt: "ARQ./24 Day 42 poster: the words FLIP BOOK above a bronze circle with fanned flip-book pages showing a blue bouncing ball in successive frames, and a pencil beside them",
+ md: `
+# Flip book.
+
+**ARQ./24 · Day 42** · Dec 21, 2026 · @Santhosh · Motion · Animation · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+There's a new free animation app for beginners. Creative Bloq's Joe Foley reported on 21 December that PaperPop, a browser-based app for hand-drawn animation, has been made with input from former Disney animator Aaron Blaise.
+
+- **Who's behind it:** Aaron Blaise and producer Nick Burch, through Creature Art Teacher, Aaron's art education and animation company.
+- **Price:** the basic version is free. Pro is a one-off $25, with no subscription.
+- **The basics:** frame-by-frame drawing and colouring, onion skinning, an exposure sheet, pencil tests and stop-motion. It runs in the browser on any device.
+- **Pro:** audio import and editing, multiplane camera moves, custom brushes, lighting and FX passes, and up to 4K exports.
+- **Learning:** the free version includes two classic tutorials, Bouncing Ball and Flour Sack. Aaron plans to animate his upcoming project *Blue* in the app and share the production files.
+- **On AI:** Creature Art Teacher says AI only helped write, debug and test some of the code. The app has no generative AI features, and artwork stays on the user's device.
+
+## The visual, explained
+
+Flip-book pages with a bouncing ball, frame by frame. It's the first exercise every animator learns, and it's built right into the app. The drawing is mine.
+
+[image: ARQ./24 Day 42 poster: the words FLIP BOOK above a bronze circle with fanned flip-book pages showing a blue bouncing ball in successive frames, and a pencil beside them]
+
+## My take
+
+What I like is how PaperPop lowers the barrier without lowering the craft. Free, in the browser, no subscription, and the first lessons are the real fundamentals, not shortcuts. Being clear about AI also builds trust: it tells users exactly what it does and doesn't do with their work.
+
+Good onboarding works the same way: start with the one exercise that teaches the core idea, then reveal the rest.
+
+## What I'm taking into my own work
+
+In my case study I'm designing onboarding for students who are new to the UK system. Like the bouncing ball, I want the first step to teach the one thing that matters most, with the details revealed only when they're needed.
+
+## Source
+
+- Creative Bloq, Joe Foley, "Former Disney artist's free animation app could be a game changer for beginners" (21 December 2026): https://www.creativebloq.com/news/former-disney-artists-free-animation-app-could-be-a-game-changer-for-beginners
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
+{day: "41", date: "2026-12-20", cat: "Brand · Identity", region: "UK · Cambridge · Gallery", read: "3 min", accent: "down.", poster: "blog/ARQ24_Day41_Sit_Down.png", alt: "ARQ./24 Day 41 poster: the words SIT DOWN above a bronze circle with a blue armchair holding a small framed artwork, and a spiral of small stones beside it",
+ md: `
+# Sit down.
+
+**ARQ./24 · Day 41** · Dec 20, 2026 · @Santhosh · Brand · Identity · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+Kettle's Yard in Cambridge turns 70 next year, and DNCO has designed its anniversary identity. Creative Boom's Tom May reported it on 16 December (a weekend pick, so it's a few days old).
+
+- **The place:** Kettle's Yard began as Jim Ede's home, a row of cottages he and his wife Helen turned into a home for themselves and their art in the mid-1950s. It opened to the public in 1957 and was given to the University of Cambridge in 1966.
+- **The idea:** a 70th-anniversary sub-brand built around circles, a motif the team found throughout the house. An expressive "70" made of dots can be cropped boldly, debossed or die-cut in print, or animated.
+- **Colour:** three pairs taken from the 2027 exhibitions: lilac with deep navy (Christopher Wood), coral with oxblood (Mona Hatoum), and sky blue with forest green (Miró's Circus).
+- **Motion:** slow reveals and subtle rotations, inspired by Jim Ede's Spiral of Stones.
+- **In their words:** DNCO design director Katy Angus: "Whilst it should feel celebratory, we were careful to retain the calm feeling the house and galleries create." And: "It's a place that encourages you to sit on the furniture and make yourself at home with the art."
+
+## The visual, explained
+
+An armchair with a small artwork, and a spiral of stones beside it. Kettle's Yard is a gallery where you're invited to sit down, so the picture is about comfort as much as art. The drawing is mine and doesn't reproduce the identity.
+
+[image: ARQ./24 Day 41 poster: the words SIT DOWN above a bronze circle with a blue armchair holding a small framed artwork, and a spiral of small stones beside it]
+
+## My take
+
+An anniversary brand usually means volume: big numbers, loud colour. DNCO did the opposite and protected the calm. The motion is slow, the motif comes from the house itself, and the tone matches the experience of visiting.
+
+That's what good brand and UX work have in common: the feeling of the interface should match the feeling of the place. A calm service shouldn't shout at you on its website.
+
+## What I'm taking into my own work
+
+The services international students deal with are often stressful already. In my case study I'm aiming for a calm tone: fewer alerts, gentle pacing, and warnings only when something truly needs action. Calm is a design decision, not an absence of design.
+
+## Source
+
+- Creative Boom, Tom May, "Come in and sit down: DNCO delivers a welcoming identity for Kettle's Yard at 70" (16 December 2026): https://www.creativeboom.com/news/come-in-and-sit-down-dnco-delivers-a-welcoming-identity-for-kettles-yard-at-70/
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
+{day: "40", date: "2026-12-19", cat: "UX · UI", region: "Global · Messaging app", read: "3 min", accent: "bar.", poster: "blog/ARQ24_Day40_One_Bar.png", alt: "ARQ./24 Day 40 poster: the words ONE BAR above a bronze circle showing a faded chat composer with separate buttons, an arrow down, and a new single rounded bar holding the add, text, camera and send controls together",
+ md: `
+# One bar.
+
+**ARQ./24 · Day 40** · Dec 19, 2026 · @Santhosh · UX · UI · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+WhatsApp is testing a redesigned chat bar on iOS. 9to5Mac's Marcus Mendes reported it on 18 December, based on a WABetaInfo report, so it isn't confirmed by WhatsApp yet.
+
+- **Today:** the attachment button sits on the left of the text field, and the sticker, camera and voice buttons sit on the right.
+- **In the test:** attachment, camera and send/voice move into one unified composer container that further adopts the Liquid Glass look. In the report's words, "WhatsApp no longer separates these buttons from the text input."
+- **While typing:** the text field widens to full width, and the attachment, sticker and send buttons move to a row below it. The aim is to make longer messages easier to review (today the field grows to five lines before scrolling).
+- **Who sees it:** selected beta testers on iOS through TestFlight. There's no general release date, and WABetaInfo says more actions will be added to the bar later.
+
+## The visual, explained
+
+The old composer, with buttons scattered around the text field, turning into one rounded bar. One container, one place to look. The drawing is mine; there are no WhatsApp logos or screenshots.
+
+[image: ARQ./24 Day 40 poster: the words ONE BAR above a bronze circle showing a faded chat composer with separate buttons, an arrow down, and a new single rounded bar holding the add, text, camera and send controls together]
+
+## My take
+
+Grouping related controls into one container is basic Gestalt, but it matters in an app people use dozens of times a day. Fewer separate targets means less scanning. Moving the buttons below the text while you type gives the message the full width, because when you're writing, the words matter more than the tools.
+
+The question I'd test is discoverability. Buttons that move around while you type can surprise people, especially older users or anyone using larger text sizes.
+
+## What I'm taking into my own work
+
+Many international students message universities and landlords on small phones, often in a second language. In my designs, I'm giving the writing space priority and keeping key actions in a stable, predictable place, then checking it with large text turned on.
+
+## Source
+
+- 9to5Mac, Marcus Mendes, "WhatsApp is testing a welcome redesign of its chat bar on iOS" (18 December 2026): https://9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios/
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
+{day: "39", date: "2026-12-18", cat: "Packaging", region: "Global · 2026 redesigns", read: "3 min", accent: "shelf.", poster: "blog/ARQ24_Day39_Top_Shelf.png", alt: "ARQ./24 Day 39 poster: the words TOP SHELF above a bronze circle with two shelves of generic cans, jars and boxes, and a bronze rosette marked 10 above the middle jar",
+ md: `
+# Top shelf.
+
+**ARQ./24 · Day 39** · Dec 18, 2026 · @Santhosh · Packaging · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+The Dieline's Rudy Sanchez picked the 10 best packaging redesigns of 2026 on 18 December. A few highlights:
+
+- **KFC, by JKR:** a global refresh focused on refinement, with the logo reading more clearly as a bucket and a wordmark replacing the red stripes.
+- **Bob's Red Mill, by Turner Duckworth:** red across the packaging, a large angled script wordmark at the top, and Bob Moore's portrait kept.
+- **7UP, by Deutsch:** a more lime-forward formula and a sleek North American identity with solid single-colour cans that keep the red dot.
+- **Bar Keeper's Friend, by JKR:** a metallic finish and a sparkle on the apostrophe, keeping the brand's quirkiness and nodding to its 144-year history.
+- **Meurisse, by Auge:** a refresh for Belgium's oldest chocolatier, with an arched shape that evokes classic cinema posters. Sanchez calls it "my favorite refresh of 2026".
+- **The rest of the list:** Zevia, Miller High Life (Soulsight), UltraB (HardCuore), Genesee (Sister Mary) and Famiglia Santoni (Stranger & Stranger).
+
+## The visual, explained
+
+A shelf of packs, with a rosette marking the best. On a real shelf, a pack has a second or two to be found and understood. The drawing is mine; the packs are generic and carry no brands.
+
+[image: ARQ./24 Day 39 poster: the words TOP SHELF above a bronze circle with two shelves of generic cans, jars and boxes, and a bronze rosette marked 10 above the middle jar]
+
+## My take
+
+What strikes me about this list is how many of these are refinements, not reinventions. KFC makes the bucket easier to read. Bob's Red Mill keeps the founder's face. Bar Keeper's Friend keeps its quirk. The winners kept what people already recognise and made it clearer.
+
+That's the same rule I'd apply to an app redesign: don't break what users have learned. Make it faster to find.
+
+## What I'm taking into my own work
+
+In my case study, students rely on a few things they already recognise: their university portal, a particular email, a familiar form. I want to improve those journeys without making students relearn them, keeping the landmarks and clearing the clutter around them.
+
+## Source
+
+- The Dieline, Rudy Sanchez, "The 10 Best Redesigns of 2026" (18 December 2026): https://thedieline.com/the-10-best-redesigns-of-2026/
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
+{day: "38", date: "2026-12-17", cat: "Spatial · Hospitality", region: "UK · London", read: "3 min", accent: "first.", poster: "blog/ARQ24_Day38_Ask_First.png", alt: "ARQ./24 Day 38 poster: the words ASK FIRST above a bronze circle with green stage curtains framing a curved copper bar, and a card above it reading WHAT DO YOU THINK? covered in coloured voting stickers",
+ md: `
+# Ask first.
+
+**ARQ./24 · Day 38** · Dec 17, 2026 · @Santhosh · Spatial · Hospitality · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+Studio InPlace has designed Eight Hours, a 50-cover restaurant and lounge in Legal & General's New Acres neighbourhood in Wandsworth, south London. It's the second project from Nas Sharif, founder of the Hoxton restaurant Bône. Design Week reported it on 17 December.
+
+- **Designed with the regulars:** the studio invited regular Bône customers to a working lunch. Guests rotated across Design, Experience and Build tables, voted with stickers and made placemats from material samples.
+- **Three principles came out of it:** a "home from home", a shift from bright daytime to low, moody evenings, and the bar as a stage that anchors the plan.
+- **The bar:** curved and faced in antiqued copper, topped with glossy wine-red glazed tiles, under a backlit frosted acrylic canopy.
+- **The rest:** full-height holly-green velour curtains divide the space, with an oxblood-walled lounge behind them holding vinyl and board games, a timber stage for live acoustic sets, and a red-and-white chequerboard floor. Stainless steel was kept out of sight, front of house.
+- **In their words:** founder Kevin Haley: "Most restaurants ask their customers what they think once the paint is dry." And: "Nas brings the hospitality. We built the stage for it."
+
+## The visual, explained
+
+Curtains opening on a curved bar, with a voting card covered in stickers above it. The stage is the design; the stickers are how it got there. The drawing is mine.
+
+[image: ARQ./24 Day 38 poster: the words ASK FIRST above a bronze circle with green stage curtains framing a curved copper bar, and a card above it reading WHAT DO YOU THINK? covered in coloured voting stickers]
+
+## My take
+
+This is co-design in a restaurant, and it's refreshing. Haley's line says it all: most places ask for feedback once the paint is dry, when it's too late to change anything. Asking regulars before the drawings are final turns feedback into direction.
+
+The method is simple and cheap: a lunch, some stickers, material samples on the table. It's a reminder that good research doesn't need a lab, just a real invitation and a format people enjoy.
+
+## What I'm taking into my own work
+
+I'm borrowing this format for my case study. Instead of only interviewing international students, I want to run a short co-design session where they sort, vote on and sketch ideas themselves, before I commit to any screens.
+
+## Source
+
+- Design Week, "Studio InPlace draws on theatre and the family home for Eight Hours in Wandsworth" (17 December 2026): https://www.designweek.co.uk/studio-inplace-draws-on-theatre-and-the-family-home-for-eight-hours-in-wandsworth/
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
+{day: "37", date: "2026-12-16", cat: "Design tools · AI", region: "Global · Creative software", read: "3 min", accent: "out.", poster: "blog/ARQ24_Day37_Opt_Out.png", alt: "ARQ./24 Day 37 poster: the words OPT OUT above a bronze circle with a settings card whose checkbox has just been unticked by a cursor, and a greyed-out AI sparkle above it",
+ md: `
+# Opt out.
+
+**ARQ./24 · Day 37** · Dec 16, 2026 · @Santhosh · Design tools · AI · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+From 16 December, Photoshop and Lightroom users can switch off every generative AI feature. Creative Boom's Katy Cowan reported the details.
+
+- **What's covered:** Photoshop on desktop and web, and Lightroom (desktop, Classic and web), including Generative Fill and Generative Expand in Photoshop and Generative Remove in Lightroom.
+- **How:** update to Photoshop 28.1, Lightroom Classic 16.1 or Lightroom 10.1, go to Preferences and untick "Enable generative AI features". It can be turned back on any time. Non-generative tools such as Select Subject and Masking keep working.
+- **What you see:** in Photoshop, switched-off features stay visible but greyed out; in Lightroom they're greyed out or hidden.
+- **What's next, per the article:** Illustrator and InDesign in January, Premiere, After Effects and other Creative Cloud apps next spring, plus clearer labelling and admin controls.
+- **The limits:** generative AI is still on by default, so users have to opt out. Content Credentials are still attached to work made with generative tools.
+- **The background:** in late November, The New York Times told its photographers not to use Photoshop 2027 on assignments, citing features that use generative AI "in ways that may not be apparent to users".
+- **Adobe's words:** Deepa Subramaniam wrote: "We know this addresses only part of what you've asked for."
+
+## The visual, explained
+
+A settings card with its checkbox just unticked, and the AI sparkle fading above it. One small control, a big signal: people want to choose. The drawing is mine; there are no Adobe logos or screenshots.
+
+[image: ARQ./24 Day 37 poster: the words OPT OUT above a bronze circle with a settings card whose checkbox has just been unticked by a cursor, and a greyed-out AI sparkle above it]
+
+## My take
+
+Back on Day 12, Canva added AI controls. Now Adobe has done the same, after a major newsroom pushed back. The pattern is clear: when a feature changes what users make, users need to see it and control it.
+
+The detail I'd question is the default. On by default with an opt-out is a business decision, not a user-centred one. The NYT's concern was exactly that people couldn't tell when AI was involved. A visible, honest default would fix more than a hidden switch.
+
+## What I'm taking into my own work
+
+In my case study, students often accept options they don't understand: auto-renewals, data sharing, extra fees. I'm designing defaults that protect them first, with plain labels saying what each choice does, so nobody opts into something by accident.
+
+## Source
+
+- Creative Boom, Katy Cowan, "Adobe gives creative pros an 'off switch' for generative AI" (16 December 2026): https://www.creativeboom.com/news/adobe-gives-creative-pros-an-off-switch-for-generative-ai/
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
+{day: "36", date: "2026-12-15", cat: "Brand · City", region: "Switzerland · Basel", read: "3 min", accent: "bend.", poster: "blog/ARQ24_Day36_River_Bend.png", alt: "ARQ./24 Day 36 poster: the words RIVER BEND above a bronze circle with a city map where a blue river curves through blocks of buildings, crossed by two bridges, with a red tram nearby",
+ md: `
+# River bend.
+
+**ARQ./24 · Day 36** · Dec 15, 2026 · @Santhosh · Brand · City · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+Basel has a new city brand, created by Zurich agency Made Identity. Creative Boom's Tom May reported it on 15 December; the identity launched on 5 December.
+
+- **One brand instead of many:** it brings together the many logos that represented Basel, from the tourist office to the canton's various initiatives.
+- **The wordmark:** its B is shaped by the bend of the Rhine as it flows through the city, with a swoop at the top. The curve comes back as a secondary graphic, such as a ribbon of repeated wordmarks in campaign visuals.
+- **Type:** Basler Sans, an extension of Basel Grotesk with a custom B, made with Swiss foundry Optimo.
+- **Colour:** black and white, plus three colours taken from the city: 'Root' and 'Grien' from the old town's sandstone, trams and shutters, and 'Rhy' from the Rhine. A set of narrative icons and a strict grid that leaves room for photography complete the system.
+- **In their words:** Made Identity's creative director Alexander Weis calls it "a homage in several layers". Dominic Stöcklin, CMO at Basel Tourismus, says: "We have sharpened our positioning as a city of art, culture and architecture."
+
+## The visual, explained
+
+A city map with the river bending through it. The identity takes its shape from the geography people already know, so the city's most familiar feature becomes its signature. The drawing is mine; it doesn't reproduce the Basel wordmark.
+
+[image: ARQ./24 Day 36 poster: the words RIVER BEND above a bronze circle with a city map where a blue river curves through blocks of buildings, crossed by two bridges, with a red tram nearby]
+
+## My take
+
+The best part of this brand is that nothing is invented. The curve is the river, the colours are the trams and sandstone, the type is an extension of a local classic. People recognise it because they already live with it.
+
+And replacing a pile of separate logos with one system is a UX fix too: visitors and residents don't care which department made a sign, they just want to know it's the city talking.
+
+## What I'm taking into my own work
+
+Students arriving in the UK meet a crowd of logos: university, council, Home Office, bank, GP surgery. In my case study, I'm testing whether one consistent guide, using familiar landmarks from their own week, makes official information easier to trust and to find.
+
+## Source
+
+- Creative Boom, Tom May, "Made Identity brings the bend of the Rhine into Basel's beautiful new city brand" (15 December 2026): https://www.creativeboom.com/news/made-identity-brings-the-bend-of-the-rhine-into-basels-new-city-brand/
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
+{day: "35", date: "2026-12-14", cat: "UK Design Industry", region: "UK · 2026 wrapped", read: "3 min", accent: "wins.", poster: "blog/ARQ24_Day35_Craft_Wins.png", alt: "ARQ./24 Day 35 poster: the words CRAFT WINS above a bronze circle with a three-step podium, a big pencil on the top step, a blue AI chip on the second and a green tick on the third",
+ md: `
+# Craft wins.
+
+**ARQ./24 · Day 35** · Dec 14, 2026 · @Santhosh · UK Design Industry · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+Creative Boom's Katy Cowan wrapped up 2026 in the creative industry in her Booms & Shakes column on 14 December. The headline: a year of consolidation, and a fresh focus on craft.
+
+- **"The year of the strategist":** agencies including Stitchy, Thirst, Cave, House of Communication and Tommy made strategy hires. Stitchy doubled its strategy team.
+- **Consolidation:** autumn brought "a ton of restructuring and mergers", including Bray Leino's merger with Krow.
+- **Double acts:** shared creative leadership became common, from two CCOs at TBWA\Media Arts Lab to two creative duos hired at LOLA Madrid.
+- **AI:** in Cowan's words, AI "stopped being the headline and became the excuse", with the emphasis back on human judgement.
+- **Craft:** studios including Aardman, NOMINT, Buff, Territory Studio and Feel Films backed craft with action, and small independent studios "kept stealing the big wins".
+- **The big number:** the Design Council values UK design at £136.7bn, up 40% since 2019.
+
+## The visual, explained
+
+A podium where a pencil takes first place, with an AI chip on the second step. AI didn't disappear this year; it just stopped being the story. Human craft and judgement climbed back to the top. The drawing is mine.
+
+[image: ARQ./24 Day 35 poster: the words CRAFT WINS above a bronze circle with a three-step podium, a big pencil on the top step, a blue AI chip on the second and a green tick on the third]
+
+## My take
+
+Two things in this round-up matter to anyone job hunting in design right now. First, strategy hires: studios want people who can explain *why*, not just make things. Second, AI as "the excuse": the tools are everywhere, so the difference is the person using them.
+
+That's encouraging. Research, reasoning and craft are exactly the parts of UX that don't get automated away.
+
+## What I'm taking into my own work
+
+My UX case study on international students in the UK is my attempt to show that thinking: real interviews, my own experience, and the reasoning behind each design decision written down. The final screens matter, but the *why* behind them is what I want hiring managers to see.
+
+## Source
+
+- Creative Boom, Katy Cowan, "Booms & Shakes: 2026 wrapped – a year of consolidation and a fresh focus on craft" (14 December 2026): https://www.creativeboom.com/news/booms-shakes-2026-wrapped-from-industry-consolidation-to-a-new-focus-on-craft/
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
+{day: "34", date: "2026-12-13", cat: "Brand · Identity", region: "Europe · Hospitality", read: "3 min", accent: "key.", poster: "blog/ARQ24_Day34_Time_Key.png", alt: "ARQ./24 Day 34 poster: the words TIME KEY above a bronze circle with a round hotel key tag shaped like a clock face, a blue wedge sweeping from twelve o'clock",
+ md: `
+# Time key.
+
+**ARQ./24 · Day 34** · Dec 13, 2026 · @Santhosh · Brand · Identity · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+Amsterdam studio Manual has created a new identity for The Social Hub, a hybrid hospitality brand with 21 hotels in eight European countries that mixes hotel stays, coworking, live music, gyms and rooftops. Creative Boom's Tom May reported it on 10 December. The organising idea is time.
+
+- **The logo:** a 12-sided, scalloped shape that stands for both the 12 hours on a clock face and the 12 months of the year. It works as a frame, a cut-out and a hole punch.
+- **Motion:** angled wipes sweep around the logo like a ticking second hand, revealing photography or splitting the screen into colour blocks.
+- **Type and colour:** Hour Font, a bespoke typeface made with Dutch type studio Blast Foundry, with angled cuts that echo the spacing of a clock face. The palette runs from cobalt blue and pillar-box red to lime, burgundy and forest green.
+- **Photography:** Barcelona photographer Ana Cuba shot local couples, friends and travellers, instead of the empty, polished interiors typical of hotel brands.
+- **Rollout:** the design already runs in the membership programme, launched in Barcelona in mid-November, and rolls out across all 21 hotels over the coming months.
+- **In their words:** Manual's creative director Joe Burrin said they needed to move the message away from The Social Hub "as just being a beautifully designed space". His summary: "Time ties everything together."
+
+## The visual, explained
+
+A round hotel key tag that's also a clock face. The key is the first thing you hold when you arrive; making it about time captures the idea that the brand is about how you spend your hours, not just the room. The drawing is mine and doesn't reproduce The Social Hub's logo.
+
+[image: ARQ./24 Day 34 poster: the words TIME KEY above a bronze circle with a round hotel key tag shaped like a clock face, a blue wedge sweeping from twelve o'clock]
+
+## My take
+
+The smartest move is the one in Burrin's quote: shifting the story from "beautiful space" to "how you spend your time". Every hotel can show a nice room. Fewer can show a life happening in it, which is exactly why the photography features real people, not empty interiors.
+
+For UX, that's the difference between designing features and designing a day. People don't want a coworking desk; they want a productive morning and a good evening after it.
+
+## What I'm taking into my own work
+
+For international students, the official journey is a set of separate services: visa, housing, bank, GP. But they live it as one timeline: the first week, the first month, the first term. In my case study I'm mapping the journey by time, so the design follows the student's calendar, not the organisation chart.
+
+## Source
+
+- Creative Boom, Tom May, "Manual rebrands The Social Hub, and it's about time" (10 December 2026): https://www.creativeboom.com/news/manuals-rebrand-for-the-social-hub-makes-time-the-main-ingredient/
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
+{day: "33", date: "2026-12-12", cat: "Spatial · Museum", region: "UK · Manchester", read: "3 min", accent: "in.", poster: "blog/ARQ24_Day33_Step_In.png", alt: "ARQ./24 Day 33 poster: the words STEP IN above a bronze circle with a framed blue football pitch and a set of steps leading up into the frame, a football resting on the top step",
+ md: `
+# Step in.
+
+**ARQ./24 · Day 33** · Dec 12, 2026 · @Santhosh · Spatial · Museum · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+Manchester City has a new museum, designed by Ralph Appelbaum Associates (RAA) from its London studio. Design Week reports that the Manchester City Museum Experience opens on Monday 14 December.
+
+- **The space:** 1,700 square metres in the Medlock Square development in east Manchester, built after three years of design work. A visit takes about 90 minutes, on its own or as an extension of a stadium tour, and the club is aiming for 220,000 visitors a year.
+- **The story:** a "street to stadium" narrative covering more than 140 years of club history, told across 12 spaces. It opens with a 180-degree wraparound screen and moves through spaces including a Manchester terrace street, a Media Centre, the Dressing Room of Dreams and a Trophy Room, where silverware sits beneath a large blue moon on a ceiling screen.
+- **Interaction:** RFID wristbands log what visitors do. They can design their own kit or record themselves as a matchday pundit, and the files are sent to them after the visit. There's also a fan-sourced mural.
+- **The approach:** John Blanchard of RAA said the team did not apply "a standard football museum formula", and spent time listening to fans instead.
+- **The club's view:** Jeremy Maxton, director of visitor attractions at Manchester City: "Visitors don't just read about our history; they can step into it."
+
+## The visual, explained
+
+A framed football pitch with steps leading up into it. A museum frame usually keeps you on the outside, looking in. This one invites you to walk in. The drawing is mine; there are no club crests or photos.
+
+[image: ARQ./24 Day 33 poster: the words STEP IN above a bronze circle with a framed blue football pitch and a set of steps leading up into the frame, a football resting on the top step]
+
+## My take
+
+What I like here is that the brief started with listening. Instead of a formula, the team asked fans what the club means to them, and then designed things for visitors to *do*: build a kit, be a pundit, take something home.
+
+That's a UX pattern as much as a museum one. People remember what they took part in far more than what they read on a wall. And the follow-up email with your files is a nice touch: the experience doesn't end at the exit.
+
+## What I'm taking into my own work
+
+In my UX case study on international students in the UK, I want to design for doing, not reading. Instead of long pages of rules, I'm exploring small, guided steps that leave students with something useful at the end, like a checklist they've filled in themselves.
+
+## Source
+
+- Design Week, Pushkar Mankar, "Ralph Appelbaum Associates designs Manchester City Museum Experience at Etihad Campus" (11 December 2026): https://www.designweek.co.uk/ralph-appelbaum-associates-designs-manchester-city-museum-experience-at-etihad-campus/
 
 *ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
 `},
