@@ -9,6 +9,49 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "46", date: "2026-12-25", cat: "UK Design Industry", region: "UK · Agency finances", read: "3 min", accent: "margin.", poster: "blog/ARQ24_Day46_Thin_Margin.png", alt: "ARQ./24 Day 46 poster: the words THIN MARGIN above a bronze circle with a printed page whose content runs almost to the edge, a thin margin marked 5.9% and a dashed target margin marked 15%",
+ md: `
+# Thin margin.
+
+**ARQ./24 · Day 46** · Dec 25, 2026 · @Santhosh · UK Design Industry · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+It's Christmas Day, so the news is quiet. This story was published by Design Week on 21 December, and it's one I think every UK designer should read. Design Week shared exclusive figures from the 2026 Financial Performance of Marketing Services Companies survey by Moore Kingston Smith.
+
+- **Slower growth:** gross income for UK branding and design agencies rose 3.6%, down from 6.5% the year before. After inflation, real growth was just 0.3%.
+- **Thin margins:** the average operating margin edged up from 5.6% to 5.9%. The marketing services average is 8.8%.
+- **Few hit the target:** only three agencies reached the firm's 15% minimum target margin (Koto, Dimension Development and Elmwood Design), the fewest of any discipline in the survey.
+- **Independents vs groups:** independent agencies averaged a 7.2% operating margin, while group-owned studios averaged a 2.2% loss.
+- **Teams got smaller:** agencies cut permanent headcount by 6.1% (2.0% excluding Inspired Thinking Group), and design uses freelancers more than any other sector in the survey.
+- **AI and pricing:** most studios still bill by time. Paul Winterflood, partner at Moore Kingston Smith, says "AI is currently being used primarily to improve efficiency rather than fundamentally change how services are priced." Design Week concludes that agencies need to charge for strategic thinking and creativity, not time.
+
+## The visual, explained
+
+A printed page where the content runs almost to the edge, leaving a thin margin marked 5.9%. A dashed line further in shows where the 15% target margin would sit. It's a graphic designer's way of reading a finance report: the page is full, but there's no breathing room. The drawing is mine; there are no logos or images from Design Week or the agencies.
+
+[image: ARQ./24 Day 46 poster: THIN MARGIN, a printed page with a thin 5.9% margin and a dashed 15% target margin, on a bronze circle]
+
+## My take
+
+If AI makes making things faster, then billing by the hour means getting paid less for the same result. The work that's hardest to speed up is the thinking: understanding people, framing the right problem and deciding what not to build. That's UX's home ground.
+
+So the lesson for designers isn't "work faster". It's to make the thinking visible. Show the research, the decisions and the reasons behind them, so clients and employers can see the value that doesn't show up in the final file.
+
+## What I'm taking into my own work
+
+My UX case study is about international students in the UK, and I'm building it to show the thinking, not just the screens: who I spoke to, what surprised me, which ideas I dropped and why. If studios need to sell strategy instead of hours, then designers joining them need portfolios that prove they can think, not just produce.
+
+## Source
+
+- Design Week, "UK branding and design margins hit 5.9%, group agencies slip into loss" (21 December 2026): https://designweek.co.uk/branding-and-design-margins-edge-up-to-5-9-as-group-owned-studios-slip-into-loss
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "45", date: "2026-12-24", cat: "Brand · Identity", region: "Global · 2026 in review", read: "3 min", accent: "seat.", poster: "blog/ARQ24_Day45_Back_Seat.png", slides: ["blog/ARQ24_Day45_Back_Seat.png", "blog/ARQ24_Day45_Back_Seat_2.png", "blog/ARQ24_Day45_Back_Seat_3.png", "blog/ARQ24_Day45_Back_Seat_4.png", "blog/ARQ24_Day45_Back_Seat_5.png", "blog/ARQ24_Day45_Back_Seat_6.png"], alt: "ARQ./24 Day 45 poster: the words BACK SEAT above a bronze circle with a cream car, where the letters Aa sit at the steering wheel and a small round logo badge rides in the back seat",
  md: `
 # Back seat.
