@@ -9,6 +9,51 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "47", date: "2026-12-26", cat: "Type · Design", region: "Global · Crowdsourced font", read: "3 min", accent: "hand.", poster: "blog/ARQ24_Day47_Every_Hand.png", alt: "ARQ./24 Day 47 poster: the words EVERY HAND above a bronze circle with dozens of thin, wobbly hand-drawn letter A outlines layered behind one bold averaged A, three phone-sized cards with individual handwritten A's feeding into it, and a pill reading 1,000,000+ DRAWINGS",
+ md: `
+# Every hand.
+
+**ARQ./24 · Day 47** · Dec 26, 2026 · @Santhosh · Type · Design · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+It's Boxing Day and the design news is quiet, so today's story is from 23 December. Fast Company's Jude Cramer wrote about a font that went viral because anyone can help draw it.
+
+- **The idea:** Community Sans, a project by marketer and app developer Clément Rog, asks visitors to draw the alphabet and a few symbols in their own handwriting. All the submissions are averaged into one typeface.
+- **The scale:** in the week after it launched, the project received more than 1 million drawings.
+- **How the average works:** according to the project's GitHub page, each drawing is cut into 96 points, lined up with everyone else's and averaged. Scribbles and wrong letters are left out, and nothing smooths the result, "so it keeps the crowd's wobble."
+- **It keeps changing:** each letter is the average of everyone's drawings, so it shifts slightly with every new one.
+- **Free on 1 January:** the finished font is due on 1 January 2027, free under the SIL Open Font License.
+- **Letters that move:** a separate page lets people ask AI to animate the letters in short loops. "The letter M can do a handstand, H can do push-ups, T and X can fall in love."
+- **In Rog's words:** "This is not a drill. I repeat, this is a font."
+
+## The visual, explained
+
+Dozens of thin, wobbly A's, each one slightly different, stacked behind one bold A in the middle: the average. Three small phone-sized cards with individual handwritten A's feed into it, because people draw their letters on their phones. The drawing is mine; there are no logos, screenshots or letterforms from Community Sans.
+
+[image: ARQ./24 Day 47 poster: EVERY HAND, a crowd of wobbly hand-drawn A's behind one bold averaged A, on a bronze circle]
+
+## My take
+
+Two lessons here. The first is about participation. Over a million people drew letters for a stranger's font because the ask was tiny, the result was visible straight away, and they could see their mark in something shared. That's a great piece of UX: a small action, instant feedback and a sense of ownership.
+
+The second is about averages. The averaged A is clean and readable, but nobody actually writes it. In design, "the average user" works the same way: a useful summary that describes no real person. The project is smart about this: it keeps the wobble instead of smoothing everyone into perfection. Good research does the same: it keeps the edges, not just the mean.
+
+## What I'm taking into my own work
+
+My UX case study is about international students in the UK. It would be easy to design for "the average international student", but that person doesn't exist. Someone who arrived last week, someone working night shifts and someone on their third year have very different needs. I'm keeping those differences visible in my research and testing with the edges, not just the middle.
+
+## Source
+
+- Fast Company, Jude Cramer, "The internet's newest font is made from thousands of people's handwriting. Here's how to add yours" (23 December 2026): https://www.fastcompany.com/91663038/the-internets-newest-font-is-made-from-thousands-of-peoples-handwriting-and-you-can-add-yours
+- Community Sans project page on GitHub, Clément Rog: https://github.com/clementrog/community-sans
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "46", date: "2026-12-25", cat: "UK Design Industry", region: "UK · Agency finances", read: "3 min", accent: "margin.", poster: "blog/ARQ24_Day46_Thin_Margin.png", alt: "ARQ./24 Day 46 poster: the words THIN MARGIN above a bronze circle with a printed page whose content runs almost to the edge, a thin margin marked 5.9% and a dashed target margin marked 15%",
  md: `
 # Thin margin.
