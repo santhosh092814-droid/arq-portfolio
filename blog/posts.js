@@ -9,6 +9,47 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "48", date: "2026-12-27", cat: "UX · UI", region: "Global · Music app", read: "3 min", accent: "round.", poster: "blog/ARQ24_Day48_Less_Round.png", alt: "ARQ./24 Day 48 poster: the words LESS ROUND above a bronze circle with a cream music player card with tighter corners, a dashed, very rounded older card tilted behind it, and a pill reading v16.2.47.3 · NEW UI",
+ md: `
+# Less round.
+
+**ARQ./24 · Day 48** · Dec 27, 2026 · @Santhosh · UX · UI · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+It's the quiet week between Christmas and New Year, so today's story is a small one from Christmas Eve. SammyFans' Sheetal Malviya reported that Samsung has refreshed its Samsung Music app.
+
+- **The update:** Samsung Music version 16.2.47.3 brings a redesigned interface. The basic features and music controls stay the same.
+- **The details:** a new Search icon to match the redesign, a resized Now Playing bar, and a playback screen with less rounded corners for a cleaner look.
+- **Why it matters:** SammyFans says the changes give users a preview of Samsung's One UI 9.5 design style.
+- **Looks, not features:** the article says the update is about visual changes rather than new features.
+
+## The visual, explained
+
+A music player card with tighter corners sits in front, and a dashed, much rounder card is tilted behind it: the old shape on its way out. A black bracket marks the new, tighter corner. The drawing is mine; there are no Samsung logos, screenshots or icons.
+
+[image: ARQ./24 Day 48 poster: LESS ROUND, a music player card with tighter corners in front of a dashed, rounder older card, on a bronze circle]
+
+## My take
+
+Corner radius looks like a tiny detail, but it's one of the loudest signals in a UI. Very round corners read as soft and friendly; tighter corners read as calmer and more precise. When a company like Samsung changes the radius in one app first, it's usually a sign of where the whole system is going.
+
+The other lesson is in what Samsung didn't change. The controls stayed where they were. People rely on muscle memory in a music app, often with one hand, often without looking. A visual refresh that keeps the controls in place lets the look move on without making people relearn anything. That's the right order: change the surface, protect the habits.
+
+## What I'm taking into my own work
+
+In my UX case study on international students in the UK, I'm defining tokens like corner radius and spacing early, as decisions with a reason, not leftovers. And when I iterate after testing, I'll keep the actions students already know in the same place, and change the look around them.
+
+## Source
+
+- SammyFans, Sheetal Malviya, "Samsung refreshes Music app with new UI and playback improvements" (24 December 2026): https://www.sammyfans.com/2026/12/24/samsung-refreshes-music-app-with-new-ui-and-playback-improvements/
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "47", date: "2026-12-26", cat: "Type · Design", region: "Global · Crowdsourced font", read: "3 min", accent: "hand.", poster: "blog/ARQ24_Day47_Every_Hand.png", alt: "ARQ./24 Day 47 poster: the words EVERY HAND above a bronze circle with dozens of thin, wobbly hand-drawn letter A outlines layered behind one bold averaged A, three phone-sized cards with individual handwritten A's feeding into it, and a pill reading 1,000,000+ DRAWINGS",
  md: `
 # Every hand.
