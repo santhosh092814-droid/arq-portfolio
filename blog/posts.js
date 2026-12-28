@@ -9,6 +9,49 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "49", date: "2026-12-28", cat: "Design tools · AI", region: "Global · 2027 trends", read: "3 min", accent: "eyes.", poster: "blog/ARQ24_Day49_No_Eyes.png", alt: "ARQ./24 Day 49 poster: the words NO EYES above a bronze circle with a product card showing a generic blue cheese wedge and three tags reading FLAVOUR, TEXTURE and AROMA, a blue scan line across it inside corner brackets, a crossed-out eye beside it, a faded award rosette, and a pill reading READ BY AN AI SEARCH BOT",
+ md: `
+# No eyes.
+
+**ARQ./24 · Day 49** · Dec 28, 2026 · @Santhosh · Design tools · AI · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+It's the quiet week between Christmas and New Year, so today's story is from 23 December: Creative Bloq's Tom May asked experts which tech trends will shape creative work in 2027. One of the seven stood out to me: designing for an audience without eyes.
+
+- **Two audiences:** Howard Wright, executive creative and strategic director at Marks, says a brand now has to appeal to a human and to an AI search bot.
+- **The cheese test:** for a premium blue cheese range, the brand led with awards and provenance rather than tasting notes. When the client asked an AI search engine for the best blue cheese, the range didn't rank highly. Competitors that described flavour, texture, aroma, appearance, quality and authenticity came out on top. In Wright's words: "That information was missing, and it was exactly what the AI was using to decide who was better."
+- **What's changed:** brands used to design the physical presence first and then optimise it for screens. Now, Wright says, "it's what's scanning" that counts too, and the challenge for 2027 is balancing appeal to algorithms with staying distinctive.
+- **The rest of the list:** the AI bill arriving (a Capgemini survey found 59% of executives spent significantly more on AI than expected), invisible tech, spaces that sense visitors, robots, accuracy (in a Photoroom benchmark of 4,250 AI product images, the best standalone model kept every product detail in just 29% of cases) and IP problems.
+
+## The visual, explained
+
+A product card with a generic blue cheese wedge sits inside scanning brackets. A blue scan line passes over three tags: FLAVOUR, TEXTURE, AROMA. That's what the bot reads. The award rosette in the corner, the thing the brand led with, is faded. A crossed-out eye sits beside it: this reader has no eyes. The drawing is mine; there are no brand logos or product photos.
+
+[image: ARQ./24 Day 49 poster: NO EYES, a product card with a blue cheese wedge and tasting-note tags under a scan line, a crossed-out eye beside it, on a bronze circle]
+
+## My take
+
+This is a UX story, not a marketing one. In UX we already design for more than one kind of reader: people who skim, people using screen readers, people on a slow connection. An AI search bot is one more reader, and it behaves a lot like a screen reader: it can't see your hero image or your award badge, it only gets what's written down and structured.
+
+The cheese example shows the trap. The brand told the story it was proud of (awards, origin), not the answer to the question people actually ask ("what does it taste like?"). The bot simply asked the user's question and went with whoever answered it. Good content design always started with the user's question. Now there's a machine checking whether you did.
+
+The risk Wright points to is real too: if everyone writes for the algorithm, everyone sounds the same. The job is to answer the question clearly and still sound like yourself.
+
+## What I'm taking into my own work
+
+In my UX case study on international students in the UK, the students' first questions are plain ones: how do I register with a GP, what can I work, what does this letter mean. I'm going to write my content around those exact questions, in plain words, with real structure (headings, labels, alt text), so it works for a student skimming on a phone, for a screen reader, and for any AI tool a student asks first.
+
+## Source
+
+- Creative Bloq, Tom May, "2027's creative tech trends won't just be about AI" (23 December 2026): https://www.creativebloq.com/news/thankfully-2027s-creative-tech-trends-wont-just-be-about-ai
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "48", date: "2026-12-27", cat: "UX · UI", region: "Global · Music app", read: "3 min", accent: "round.", poster: "blog/ARQ24_Day48_Less_Round.png", alt: "ARQ./24 Day 48 poster: the words LESS ROUND above a bronze circle with a cream music player card with tighter corners, a dashed, very rounded older card tilted behind it, and a pill reading v16.2.47.3 · NEW UI",
  md: `
 # Less round.
