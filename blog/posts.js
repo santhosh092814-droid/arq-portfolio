@@ -9,6 +9,50 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "50", date: "2026-12-29", cat: "Type · Typography", region: "Global · 2027 trends", read: "3 min", accent: "hand.", poster: "blog/ARQ24_Day50_By_Hand.png", alt: "ARQ./24 Day 50 poster: the words BY HAND above a bronze circle with a paper card holding a rough, hand-inked letter a with an ink drip, a blue dip pen touching it, a faint dotted geometric a behind it, and a pill reading CHARACTER OVER PERFECTION",
+ md: `
+# By hand.
+
+**ARQ./24 · Day 50** · Dec 29, 2026 · @Santhosh · Type · Typography · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+Day 50. Today Creative Bloq's Tom May asked type experts what 2027 will look like. His starting point: as AI makes neutral layouts easy, a typeface that makes a design look human, while staying legible, is worth more than ever. The experts kept coming back to ownership and character.
+
+- **Type as an asset:** Gianluca Ciancaglini, creative director at Landor, expects more brands to invest in custom typefaces: "As everyone gains access to the same tools, what sets a brand apart is character. And that still comes from human craft." Landor's Type Foundry has made custom type for Kellogg's and for Imperia (Sfoglia Grotesk, inspired by pasta sheets).
+- **Blackletter breaks out:** Ted Smith, head of art and design at BMB, says "2027 will be a year we see more of blackletter typefaces," pointing to Arsenal's Rocastle typeface by David Rudnick with Léa Bruneau. Curtis Reeve at Quiet Storm points to Interstate's Byron rebrand, which mixes blackletter, modern type and real handwriting.
+- **Letters made from real things:** for Brompton, Studio Blackburn "went straight to the factory floor and shot real metal letters cut alongside the machinery that builds the bikes." Saint-Urbain made the Casa Machá wordmark by pouring chilli oil onto a desk.
+- **The new Comic Sans:** Justin Wong, president of AIGA NY, says all-caps, wide-tracked "eyebrow" text has become visual shorthand for AI-generated design. May's point: in 2027 it may be riskier to use type that looks like it came from a prompt, even when it didn't.
+- **Character over perfection:** Ciancaglini expects brands to choose typefaces with visible character over perfect, neutral systems, and says that character often already exists in a brand's own history.
+
+## The visual, explained
+
+A rough, hand-inked letter a sits on a paper card, with a dip pen still touching it and a drip of ink running off the tail. Behind it, faint and dotted, is a perfect geometric a: the neutral version anyone can generate. The drawing is mine; there are no brand logos or typefaces from the article.
+
+[image: ARQ./24 Day 50 poster: BY HAND, a rough hand-inked letter a on a paper card with a dip pen, a faint perfect a behind it, on a bronze circle]
+
+## My take
+
+Here's the honest bit: my own posters use all-caps, wide-tracked labels. So Justin Wong's point landed. Any style that becomes the default stops meaning anything, whether it started with designers or with AI.
+
+As a UX designer, I read this as a warning about defaults more than about type. When every tool hands you the same tidy, neutral output, the work that stands out is the work with a reason behind it. Brompton's letters come from the factory floor. Arsenal's come from an old crest. The character isn't decoration; it comes from the subject.
+
+One thing doesn't change: May still says the type has to stay legible. Character that people can't read is just noise. The job is both.
+
+## What I'm taking into my own work
+
+In my UX case study on international students in the UK, I'll look for character in the students' own world, like handwritten notes, the letters and forms they get, the places they go, instead of reaching for the default look. And I'm going to check my own templates for habits I picked up without a reason, starting with those wide-tracked labels.
+
+## Source
+
+- Creative Bloq, Tom May, "Blackletter, bespoke and built by hand: typography trends for 2027" (29 December 2026): https://www.creativebloq.com/features/blackletter-bespoke-and-built-by-hand-typography-trends-for-2027
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "49", date: "2026-12-28", cat: "Design tools · AI", region: "Global · 2027 trends", read: "3 min", accent: "eyes.", poster: "blog/ARQ24_Day49_No_Eyes.png", alt: "ARQ./24 Day 49 poster: the words NO EYES above a bronze circle with a product card showing a generic blue cheese wedge and three tags reading FLAVOUR, TEXTURE and AROMA, a blue scan line across it inside corner brackets, a crossed-out eye beside it, a faded award rosette, and a pill reading READ BY AN AI SEARCH BOT",
  md: `
 # No eyes.
