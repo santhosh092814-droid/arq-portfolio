@@ -153,6 +153,31 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;margin:0 calc
 @media(max-width:860px){.hx{min-height:0}.hx-main{grid-template-columns:1fr;gap:2.4rem}.hx-q{width:min(86%,340px);order:2;justify-self:center}.hx-loc{display:none}.hx-foot{gap:1.2rem;flex-wrap:wrap}.hx h1{font-size:clamp(2.4rem,11vw,3.6rem)}}
 @media(prefers-reduced-motion:reduce){.hx *,.hx-g{animation:none!important}.hx-meta,.hx-lead,.hx .cta,.hx-foot,.hx-orbit,.hx-c,.hx-tag,.q-slash{opacity:1!important;transform:none!important}.hx-pulse,.q-sheen{display:none}.ln>span{transform:none}.q-ring{-webkit-mask-image:none;mask-image:none}}
 
+/* hero: poster collage */
+.hc{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);align-items:center;gap:clamp(20px,3vw,48px);min-height:calc(100svh - 70px);padding-block:clamp(28px,5vh,56px)}
+header .btn{white-space:nowrap}
+.hc-kick{color:var(--ac);margin:0 0 1.1rem}
+.hc h1{font:700 clamp(2.9rem,6.4vw,6.2rem)/.94 var(--disp);letter-spacing:-.045em;margin:0 0 1.8rem;color:var(--fg)}
+.hc h1 span{display:block}.hc h1 em{font-style:normal;color:var(--ac)}
+.hc-lead{max-width:29em;color:var(--mute);font-size:clamp(1.02rem,1.3vw,1.2rem);margin:0 0 2rem}
+.hc .cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.hc-stats{display:flex;flex-wrap:wrap;gap:1.4rem 3rem;margin:clamp(28px,6vh,64px) 0 0;padding:0}
+.hc-stats div{margin:0}.hc-stats b{display:block;font:700 clamp(1.8rem,2.6vw,2.4rem)/1 var(--disp);letter-spacing:-.03em;color:var(--fg)}
+.hc-stats span{display:block;margin-top:.35rem;color:var(--dim)}
+.hc-art{position:relative;justify-self:end;width:min(100%,calc((100svh - 120px)*.9));aspect-ratio:.9}
+.hc-art a{display:block;position:absolute;width:var(--w);left:var(--x);top:var(--y);transform:rotate(var(--r));filter:drop-shadow(0 24px 34px rgba(0,0,0,.28));transition:transform .5s var(--ease);z-index:var(--z,1)}
+.hc-art a:hover{transform:rotate(var(--r)) translateY(-6px)}
+.hc-art img{display:block;width:100%;height:auto;border-radius:3px}
+.hc-kick,.hc h1,.hc-lead,.hc .cta,.hc-stats{opacity:0;transform:translateY(14px);animation:hcin .8s var(--ease) forwards}
+.hc h1{animation-delay:.1s}.hc-lead{animation-delay:.25s}.hc .cta{animation-delay:.35s}.hc-stats{animation-delay:.45s}
+.hc-art a{opacity:0;animation:hcpop .9s var(--ease) forwards}
+.hc-art a:nth-child(1){animation-delay:.2s}.hc-art a:nth-child(2){animation-delay:.3s}.hc-art a:nth-child(3){animation-delay:.4s}.hc-art a:nth-child(4){animation-delay:.5s}.hc-art a:nth-child(5){animation-delay:.6s}
+@keyframes hcin{to{opacity:1;transform:none}}@keyframes hcpop{to{opacity:1}}
+@media(max-width:860px){.hc{grid-template-columns:1fr;min-height:0;gap:2rem;padding-top:28px}.hc-art{justify-self:center;width:min(100%,520px)}.hc-stats{margin-top:1.6rem}}
+@media(max-height:560px) and (orientation:landscape){.hc{grid-template-columns:1fr 1fr;min-height:calc(100svh - 70px);padding-block:14px}.hc-art{width:min(100%,calc((100svh - 90px)*.9))}.hc h1{font-size:clamp(1.9rem,8.5vh,3rem);margin-bottom:.8rem}.hc-lead,.hc-stats{display:none}.hc-kick{margin-bottom:.5rem}}
+@media(prefers-reduced-motion:reduce){.hc *{animation:none!important;opacity:1!important;transform:none}.hc-art a{transform:rotate(var(--r))!important}}
+
+
 /* ticker */
 .tk{border-block:1px solid var(--line);overflow:hidden;margin:0 calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-block:1.05rem}
 .tk div{display:flex;width:max-content;animation:mq 38s linear infinite}
@@ -470,27 +495,15 @@ footer .fb nav a{display:inline-flex;align-items:center;min-height:44px}
 </header>
 
 <main id="top">
-<section class="hx" id="top" aria-label="Made By ARQ">
-  <div class="hx-bg" aria-hidden="true"><i class="grid"></i><i class="glow"></i><i class="grain"></i></div>
-  <div class="w hx-in">
-    <div class="hx-meta mono" aria-hidden="true"><span>Made By ARQ</span><span class="hx-loc">52.4862° N &nbsp;1.8904° W</span><span><b class="hx-dot"></b>Birmingham <time id="hxt">--:--</time></span></div>
-    <div class="hx-main">
-      <div class="hx-copy">
-        <h1><span class="ln"><span style="--d:120ms">Products people</span></span><span class="ln"><span style="--d:260ms" class="hx-g">understand</span></span><span class="ln"><span style="--d:400ms">at first use.</span></span></h1>
-        <p class="hx-lead">ARQ. designs and builds interfaces, websites and brand material. We start with the people who will use the thing, and finish when it is clear, fast and quietly well made.</p>
-        <div class="cta"><a class="btn" href="#contact">Start a project <i aria-hidden="true">→</i></a><a class="btn ghost hx-ghost" href="#work">See the work</a></div>
-      </div>
-      <div class="hx-q" aria-label="ARQ. Q mark">
-        <svg class="hx-orbit o1" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="196" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/><g stroke="currentColor" stroke-opacity=".55" stroke-width="1" id="ticks"></g></svg>
-        <svg class="hx-orbit o2" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="168" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-dasharray="2 9"/><circle cx="200" cy="32" r="3.2" fill="#C9915F"/></svg>
-        <span class="hx-pulse"></span>
-        <div class="hx-mark"><img class="q-ring" src="assets/q/q-ring.png" alt="" width="998" height="906"><img class="q-slash" src="assets/q/q-slash.png" alt="" width="998" height="906"><i class="q-sheen"></i></div>
-        <span class="hx-c a"></span><span class="hx-c b"></span><span class="hx-c c"></span><span class="hx-c d"></span>
-        <span class="hx-tag mono">Q · The ARQ. mark</span>
-      </div>
-    </div>
-    <div class="hx-foot mono" aria-hidden="true"><span class="hx-scroll"><i></i>Scroll</span><span>Interfaces</span><span>Websites</span><span>Brand</span><span>Motion</span></div>
+<section class="w hc" id="top" aria-label="Made By ARQ">
+  <div class="hc-copy">
+    <p class="hc-kick mono">UX · Brand · Motion</p>
+    <h1><span>Make it clear.</span><span><em>Make it felt.</em></span></h1>
+    <p class="hc-lead">ARQ. designs and builds interfaces, websites and brand material. We start with the people who will use the thing, and finish when it is clear, fast and quietly well made.</p>
+    <div class="cta"><a class="btn" href="#contact">Start a project <i aria-hidden="true">→</i></a><a class="btn ghost" href="#work">See the work</a></div>
+    <dl class="hc-stats mono"><div><dt hidden>Posters</dt><b>25</b><span>Posters</span></div><div><b>5</b><span>Disciplines</span></div><div><b>Birmingham</b><span>Studio</span></div></dl>
   </div>
+  <div class="hc-art" aria-hidden="false"><a href="#work" style="--w:38%;--x:1.4%;--y:29.6%;--r:-9deg;--z:1" aria-label="Frieze London poster"><img src="assets/posters/frieze-london-art-is-not-still.webp" alt="" width="900" height="1125" loading="lazy"></a><a href="#work" style="--w:33%;--x:26.4%;--y:63%;--r:-3deg;--z:2" aria-label="Birmingham Pride poster"><img src="assets/posters/birmingham-pride-2026-poster.webp" alt="" width="900" height="1125" loading="lazy"></a><a href="#work" style="--w:40%;--x:57%;--y:2.5%;--r:6deg;--z:1" aria-label="Moseley Folk poster"><img src="assets/posters/moseley-folk-arts-festival-2026.webp" alt="" width="900" height="1125" loading="lazy"></a><a href="#work" style="--w:45%;--x:19.4%;--y:7.4%;--r:-5deg;--z:3" aria-label="London Design Festival poster"><img src="assets/posters/london-design-materials-festival.webp" alt="" width="900" height="1125" loading="eager"></a><a href="#work" style="--w:44%;--x:48.6%;--y:46.9%;--r:4deg;--z:4" aria-label="Flatpack poster"><img src="assets/posters/flatpack-20-years-of-cinema.webp" alt="" width="900" height="1125" loading="eager"></a></div>
 </section>
 
 <div class="w" id="stack">
