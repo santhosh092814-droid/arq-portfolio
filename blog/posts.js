@@ -9,6 +9,48 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "51", date: "2026-12-30", cat: "Brand · Identity", region: "USA · Horticulture", read: "3 min", accent: "grass.", poster: "blog/ARQ24_Day51_Touch_Grass.png", alt: "ARQ./24 Day 51 poster: the words TOUCH GRASS above a bronze circle with an open blue-covered book, grass and a two-leaf sprout growing out of its pages and roots hanging below it, and a pill reading A BRAND BOOK YOU CAN HOLD",
+ md: `
+# Touch grass.
+
+**ARQ./24 · Day 51** · Dec 30, 2026 · @Santhosh · Brand · Identity · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+Day 51. As 2026 wraps up, Creative Bloq's Joe Foley named his "entirely subjective choice as the best rebrand of 2026": the new identity for the Pennsylvania Horticultural Society (PHS), which turns 200 in 2027.
+
+- **From tree to roots:** the old logo was what Foley calls a "generic-looking tree emblem". Philadelphia agency Smith & Diction replaced it with the society's three letters, P, H and S, which become roots, each sprouting a different native plant illustrated by Summer McClure.
+- **A logo that moves:** Henrique Barone animated the plants growing out of the letters frame by frame, and Justin Lawes made a second animation of them swaying.
+- **A big, living system:** dozens of colours beyond a core of greens and blues, native-flora illustrations for social posts and signage, a peony for the society's flower show, and Caslon Doric as the lead typeface, supported by ES Park, inspired by old PHS exhibition posters.
+- **Rooted in the tangible:** instead of a digital case study, the agency made a physical brand book, "as a reminder to touch grass and hold books." In their words: "This isn't a shiny digital brand, it's rooted in the tangible."
+- **Why it won:** Foley says the identity is allowed to "grow like a garden", proof that a system can be expansive and diverse and still be recognisable.
+
+## The visual, explained
+
+An open brand book, with grass and a sprout growing out of its pages and roots hanging underneath. It's the agency's line turned into one picture: a brand you can hold, that grows. The drawing is mine; there are no PHS logos, letters or illustrations from the article.
+
+[image: ARQ./24 Day 51 poster: TOUCH GRASS, an open book with grass and a sprout growing from its pages and roots below, on a bronze circle]
+
+## My take
+
+What I like most isn't the logo. It's that the brand was designed to grow. A society that turns 200 next year doesn't need a logo that stays the same; it needs a system that can take a new plant, a new event, a new season, and still look like itself. That's a UX idea as much as a branding one: you design the rules and the parts, not just the hero screen.
+
+And the brand book. Smith & Diction said a shiny digital case study "just felt inauthentic." For an organisation about gardens and getting people outside, a book you hold is the right touchpoint. The format matches the people and the message. That's the part I want to get better at: choosing the medium because of who it's for, not because it's the default.
+
+## What I'm taking into my own work
+
+In my UX case study on international students in the UK, I'll design the output to grow: a small set of parts (cards, labels, colours) that can take a new topic, like housing, GP registration or part-time work, without starting over. And I'll ask where students actually are. Some of the most useful things for a new student might be printed, like a card in a welcome pack, not another app screen.
+
+## Source
+
+- Creative Bloq, Joe Foley, "The best rebrand of 2026 was a beautiful 'reminder to touch grass'" (29 December 2026): https://www.creativebloq.com/news/the-best-rebrand-of-2026-was-a-beautiful-reminder-to-touch-grass
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "50", date: "2026-12-29", cat: "Type · Typography", region: "Global · 2027 trends", read: "3 min", accent: "hand.", poster: "blog/ARQ24_Day50_By_Hand.png", alt: "ARQ./24 Day 50 poster: the words BY HAND above a bronze circle with a paper card holding a rough, hand-inked letter a with an ink drip, a blue dip pen touching it, a faint dotted geometric a behind it, and a pill reading CHARACTER OVER PERFECTION",
  md: `
 # By hand.
