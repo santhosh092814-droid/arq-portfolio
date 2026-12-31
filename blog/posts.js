@@ -9,6 +9,47 @@
 //  3. Save, commit, done. Keep the backtick ` characters that wrap the md text; if your article needs a
 //     backtick, write \` instead.
 window.ARQ24_POSTS = [
+{day: "52", date: "2026-12-31", cat: "Physical design", region: "Global · 2026 in review", read: "3 min", accent: "screen.", poster: "blog/ARQ24_Day52_Off_Screen.png", alt: "ARQ./24 Day 52 poster: the words OFF SCREEN above a bronze circle with a small hand-made model coffee shop with a blue tiled roof, lattice window and cup sign, standing in front of a switched-off phone and casting a shadow, and a pill reading SEE IT IN REAL LIFE",
+ md: `
+# Off screen.
+
+**ARQ./24 · Day 52** · Dec 31, 2026 · @Santhosh · Physical design · 3 min read
+
+## What is ARQ./24?
+
+ARQ./24 is a daily series where I pick one real story from the design world and share what it means to me as a UX designer. One story, one take, every day. Everything is taken from published sources, with links at the end of each post so you can read the original yourself.
+
+## What happened
+
+Day 52, the last day of 2026. Looking back on the year, Creative Bloq's Tom May wrote that the designs that stayed with him weren't ones he saw on a screen. They were ones he had to see in person.
+
+- **The world's smallest coffee shops:** at Milan Design Week in April, De'Longhi showed five working coffee machines, each disguised as a miniature building from a different world city. They were made by model-maker Simon Weisse, who also worked on Wes Anderson's *The Grand Budapest Hotel*, and his workshop spent more than 1,500 hours on them. Weisse's point: "On set, when we film, we cheat all the time." On public display, "there was nowhere to hide."
+- **Marble you can walk around:** at Hï Ibiza's Culture Collective, Italian sculptor Nazareno Biondo showed a life-size Vespa and Fiat 500, both carved from solid marble.
+- **Work in its place:** May also points to a gallery wall for young street artists at the Crystal Ship festival in Ostend, and an artist collective in Reggio Emilia, Atelier ViaDueGobbiTre, that opened all five of its floors to the public.
+- **The habit behind it:** his diagnosis is that "we find our references on screens, make our work on screens, present it on screens," which is part of why so much work looks the same. He isn't against screens; his resolution is "to spend less time looking at pictures of things on screens, and more time looking at things in real life."
+
+## The visual, explained
+
+A small, hand-made model coffee shop stands on the table in front of a phone that's switched off. The phone is the flat picture; the model is the real thing, with weight, a roof you could touch and a shadow of its own. The drawing is mine; there are no De'Longhi machines, brand logos or photos from the article.
+
+[image: ARQ./24 Day 52 poster: OFF SCREEN, a hand-made model coffee shop casting a shadow in front of a switched-off phone, on a bronze circle]
+
+## My take
+
+It's a funny story to end a daily series on, because ARQ./24 lives on screens. But I think May is right, and it's a UX point as much as a craft one. The people I design for don't live in my Figma file. They live in kitchens, buses, shared flats and queues, with a phone in one hand. Screens flatten all of that. You only see scale, context, light and noise when you're there.
+
+Weisse's line is the one I'll keep: on screen you can cheat; in real life there's nowhere to hide. A prototype tested on my laptop can cheat too. Put it in someone's hand on a cold platform with bad signal and you find out what's real.
+
+## What I'm taking into my own work
+
+For my UX case study on international students in the UK, the next step is fewer screenshots and more time in the places students actually are: the international office, the bank queue, the GP waiting room, the first week in a shared house. I'll film it, print the work out, pin it on a wall and look at it there. That's also how ARQ./24 changes in 2027: fewer posts, each one done properly.
+
+## Source
+
+- Creative Bloq, Tom May, "The best designs I saw this year weren't on screens... and we can all learn something from that" (30 December 2026): https://www.creativebloq.com/news/the-best-designs-i-saw-this-year-werent-on-screens-and-we-can-all-learn-something-from-that
+
+*ARQ./24 is a daily design news series by Santhosh Muthu at ARQ. One design story, every day.*
+`},
 {day: "51", date: "2026-12-30", cat: "Brand · Identity", region: "USA · Horticulture", read: "3 min", accent: "grass.", poster: "blog/ARQ24_Day51_Touch_Grass.png", alt: "ARQ./24 Day 51 poster: the words TOUCH GRASS above a bronze circle with an open blue-covered book, grass and a two-leaf sprout growing out of its pages and roots hanging below it, and a pill reading A BRAND BOOK YOU CAN HOLD",
  md: `
 # Touch grass.
